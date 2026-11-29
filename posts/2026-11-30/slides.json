@@ -1,0 +1,250 @@
+{
+  "issue": "VOL.17 · 2026.11.30",
+  "reel_outro": "다음엔 어느 나라 맛일까요?",
+  "slides": [
+    {
+      "bg": "#FFD43B",
+      "illus": "basket",
+      "illus_bg": "#FFF7E4",
+      "illus_svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"200\" cy=\"350\" rx=\"160\" ry=\"18\" fill=\"#16131A\" opacity=\".18\"/><g transform=\"translate(0 0) scale(0.5)\"><path d=\"M90 250 q-30 -70 30 -110 q60 -35 110 10 q30 30 10 70 l-40 40 q-60 40 -110 -10z\" fill=\"#D9480F\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M200 300 q-40 -80 30 -120 q60 -30 100 20 q25 35 0 70 l-40 30 q-55 35 -90 0z\" fill=\"#E8590C\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M290 250 l40 -20 q20 -10 30 5 q10 15 -5 25 q15 10 5 25 q-10 15 -30 5 l-40 -15z\" fill=\"#FFF3E0\" stroke=\"#16131A\" stroke-width=\"8\"/><g fill=\"#7A1F00\"><circle cx=\"130\" cy=\"190\" r=\"7\"/><circle cx=\"170\" cy=\"215\" r=\"6\"/><circle cx=\"250\" cy=\"220\" r=\"7\"/><circle cx=\"285\" cy=\"255\" r=\"6\"/><circle cx=\"240\" cy=\"275\" r=\"6\"/></g><path d=\"M300 110 l10 -30 l10 30 l30 0 l-24 18 l9 30 l-25 -18 l-25 18 l9 -30 l-24 -18z\" fill=\"#2F9E44\" stroke=\"#16131A\" stroke-width=\"8\"/></g><g transform=\"translate(200 0) scale(0.5)\"><path d=\"M80 175 q120 -120 240 0z\" fill=\"#FFE8C2\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M70 190 q130 -20 260 0 q-10 20 -30 15 q-30 15 -60 0 q-30 15 -70 0 q-30 15 -60 0 q-25 8 -40 -15z\" fill=\"#8CE99A\" stroke=\"#16131A\" stroke-width=\"8\"/><rect x=\"80\" y=\"205\" width=\"240\" height=\"60\" rx=\"30\" fill=\"#F08C00\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M90 222 q40 -15 80 0 q40 15 80 0 q30 -10 60 0 l0 18 q-110 20 -220 0z\" fill=\"#C92A2A\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M80 278 h240 q0 50 -40 55 h-160 q-40 -5 -40 -55z\" fill=\"#FFE8C2\" stroke=\"#16131A\" stroke-width=\"8\"/></g><g transform=\"translate(0 180) scale(0.5)\"><ellipse cx=\"200\" cy=\"300\" rx=\"150\" ry=\"30\" fill=\"#FFF\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M80 280 q0 -30 120 -30 q120 0 120 30 q0 25 -120 25 q-120 0 -120 -25z\" fill=\"#9C36B5\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M85 240 q0 -30 115 -30 q115 0 115 30 q0 25 -115 25 q-115 0 -115 -25z\" fill=\"#AE3EC9\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M90 200 q0 -30 110 -30 q110 0 110 30 q0 25 -110 25 q-110 0 -110 -25z\" fill=\"#BE4BDB\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M140 175 q-10 -40 30 -45 q10 -35 45 -25 q40 -5 35 35 q25 20 0 35z\" fill=\"#E5DBFF\" stroke=\"#16131A\" stroke-width=\"8\"/><g fill=\"#4263EB\"><circle cx=\"120\" cy=\"205\" r=\"10\"/><circle cx=\"285\" cy=\"215\" r=\"10\"/><circle cx=\"270\" cy=\"255\" r=\"9\"/></g><g fill=\"#FFF\"><rect x=\"160\" y=\"190\" width=\"10\" height=\"10\" rx=\"3\"/><rect x=\"230\" y=\"196\" width=\"10\" height=\"10\" rx=\"3\"/></g></g><g transform=\"translate(200 180) scale(0.5)\"><path d=\"M70 170 l260 -40 l0 170 l-260 40z\" fill=\"#3B2A22\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M70 230 l260 -40 M70 280 l260 -40\" stroke=\"#F8F0E3\" stroke-width=\"16\"/><path d=\"M70 170 l260 -40 l0 170 l-260 40z\" fill=\"none\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M70 170 q60 -35 130 -30 q70 -20 130 -10 l-260 40z\" fill=\"#5C3A21\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M150 150 q20 -50 50 -20 q30 30 55 -15\" fill=\"none\" stroke=\"#16131A\" stroke-width=\"26\"/><path d=\"M150 150 q20 -50 50 -20 q30 30 55 -15\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"14\"/><path d=\"M200 140 q10 -10 5 -20\" fill=\"none\" stroke=\"#69DB7C\" stroke-width=\"10\"/><g fill=\"#8B5A2B\"><circle cx=\"110\" cy=\"160\" r=\"6\"/><circle cx=\"280\" cy=\"135\" r=\"6\"/><circle cx=\"240\" cy=\"150\" r=\"5\"/></g></g><g transform=\"translate(110 95) scale(0.48)\"><path d=\"M120 110 h150 l-15 230 h-120z\" fill=\"#FFC94A\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M110 115 q0 -45 45 -40 q15 -30 50 -20 q35 -15 55 15 q35 0 25 45z\" fill=\"#FFF\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M310 330 q-10 -120 20 -220\" fill=\"none\" stroke=\"#16131A\" stroke-width=\"8\"/><g fill=\"#F4B860\" stroke=\"#16131A\" stroke-width=\"8\"><ellipse cx=\"315\" cy=\"150\" rx=\"14\" ry=\"24\"/><ellipse cx=\"345\" cy=\"185\" rx=\"14\" ry=\"24\"/><ellipse cx=\"310\" cy=\"215\" rx=\"14\" ry=\"24\"/><ellipse cx=\"340\" cy=\"250\" rx=\"14\" ry=\"24\"/></g><path d=\"M60 230 q-20 40 10 70 q30 -30 10 -70z\" fill=\"#8CE99A\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M80 230 q30 30 0 75 q-20 -35 0 -75z\" fill=\"#51CF66\" stroke=\"#16131A\" stroke-width=\"8\"/></g></g>",
+      "kicker": "11월 5주 · F&B 신상 노트",
+      "kind": "cover",
+      "list": [
+        "윙스탑 쓰촨 윙",
+        "日맥도날드 볼로네제",
+        "스누즈 우베 팬케이크",
+        "파바 미국 블랙초코",
+        "테라 태즈메이니아"
+      ],
+      "sub": "쓰촨·우베·태즈메이니아, 고향 맛을 앞세워요",
+      "tags": [
+        "VOL.17",
+        "11.30"
+      ],
+      "title": "<em>국경</em> 넘은 맛이<br><em>신상</em> 주인공이에요"
+    },
+    {
+      "accent": "#D9480F",
+      "bg": "#FFB199",
+      "chips": [
+        "쓰촨 후추의 얼얼한 매운맛",
+        "생강·간장·마늘을 더했어요",
+        "11.24부터 미국 전역 한정"
+      ],
+      "clip": {
+        "date": "26.11.16",
+        "outlet": "NRN",
+        "text": "쓰촨 후추에 생강·간장 맛을 섞었대요",
+        "type": "기사"
+      },
+      "date": "11.24 출시",
+      "illus": "burger",
+      "illus_bg": "#FFE3D3",
+      "illus_svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"200\" cy=\"350\" rx=\"160\" ry=\"18\" fill=\"#16131A\" opacity=\".18\"/><path d=\"M90 250 q-30 -70 30 -110 q60 -35 110 10 q30 30 10 70 l-40 40 q-60 40 -110 -10z\" fill=\"#D9480F\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M200 300 q-40 -80 30 -120 q60 -30 100 20 q25 35 0 70 l-40 30 q-55 35 -90 0z\" fill=\"#E8590C\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M290 250 l40 -20 q20 -10 30 5 q10 15 -5 25 q15 10 5 25 q-10 15 -30 5 l-40 -15z\" fill=\"#FFF3E0\" stroke=\"#16131A\" stroke-width=\"8\"/><g fill=\"#7A1F00\"><circle cx=\"130\" cy=\"190\" r=\"7\"/><circle cx=\"170\" cy=\"215\" r=\"6\"/><circle cx=\"250\" cy=\"220\" r=\"7\"/><circle cx=\"285\" cy=\"255\" r=\"6\"/><circle cx=\"240\" cy=\"275\" r=\"6\"/></g><path d=\"M300 110 l10 -30 l10 30 l30 0 l-24 18 l9 30 l-25 -18 l-25 18 l9 -30 l-24 -18z\" fill=\"#2F9E44\" stroke=\"#16131A\" stroke-width=\"8\"/><path transform=\"translate(330 300)\" d=\"M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z\" fill=\"#FFD43B\" stroke=\"#16131A\" stroke-width=\"8\"/></g>",
+      "img_credit": "사진 제공: 윙스탑",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.nrn.com/fast-casual/wingstop-launches-sizzlin-sichuan-flavor",
+      "img_url": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/bltfed78df8a4142546/6afb120b84c05d0a8b56d4c3/Wingstop_Sizuan.png?width=1280&auto=webp&quality=80&disable=upscale",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "시즐린 쓰촨(Sichuan) 윙",
+      "note": "3분기 미국 동일매장 매출이 5.4% 줄자, 새 맛으로 손님을 다시 부르고 있어요. 멕시코 타진 맛에 이어 이번엔 중국 쓰촨이에요.",
+      "price_label": "번들 1인 $7부터",
+      "price_tag": "약 9.4천원",
+      "q": "미국 치킨 윙에<br>쓰촨 '얼얼함' 입혔어요",
+      "src": "출처: NRN(2026.11.16) · 윙스탑 3분기 실적 발표",
+      "stat": {
+        "cap": "3분기 · 6분기 연속 감소 · NRN",
+        "label": "美 동일매장 매출",
+        "value": "-5.4%"
+      },
+      "store": "미국 · 윙스탑",
+      "tags": [
+        "01 / 05",
+        "미국 · 외식"
+      ]
+    },
+    {
+      "accent": "#0CA678",
+      "bg": "#A8EFD2",
+      "chips": [
+        "소고기·토마토 볼로네제",
+        "그라코로 번에 우유 추가",
+        "12월 중순까지 한정"
+      ],
+      "clip": {
+        "date": "26.11.19",
+        "outlet": "임프레스 그루메워치",
+        "text": "25일부터 볼로네제 그라코로를 판대요",
+        "type": "기사"
+      },
+      "date": "11.25 출시",
+      "illus": "burger",
+      "illus_bg": "#E3FAF0",
+      "illus_svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"200\" cy=\"350\" rx=\"160\" ry=\"18\" fill=\"#16131A\" opacity=\".18\"/><path d=\"M80 175 q120 -120 240 0z\" fill=\"#FFE8C2\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M70 190 q130 -20 260 0 q-10 20 -30 15 q-30 15 -60 0 q-30 15 -70 0 q-30 15 -60 0 q-25 8 -40 -15z\" fill=\"#8CE99A\" stroke=\"#16131A\" stroke-width=\"8\"/><rect x=\"80\" y=\"205\" width=\"240\" height=\"60\" rx=\"30\" fill=\"#F08C00\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M90 222 q40 -15 80 0 q40 15 80 0 q30 -10 60 0 l0 18 q-110 20 -220 0z\" fill=\"#C92A2A\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M80 278 h240 q0 50 -40 55 h-160 q-40 -5 -40 -55z\" fill=\"#FFE8C2\" stroke=\"#16131A\" stroke-width=\"8\"/><path transform=\"translate(340 80)\" d=\"M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z\" fill=\"#FFD43B\" stroke=\"#16131A\" stroke-width=\"8\"/></g>",
+      "kind": "product",
+      "name": "코쿠우마 볼로네제 그라코로",
+      "note": "일본 겨울 단골 메뉴 그라코로에 이탈리아식 미트소스를 넣었어요. 감자튀김엔 소고기·마늘 간장 맛 가루도 새로 나왔어요.",
+      "price_label": "단품 510엔부터",
+      "price_tag": "약 4.3천원",
+      "q": "일본 겨울 고로케 버거,<br>속은 이탈리아 볼로네제",
+      "src": "출처: 임프레스 그루메워치(2026.11.19) · 유통뉴스",
+      "stat": {
+        "cap": "日 맥도날드 · 2026년 2분기까지",
+        "label": "기존점 매출 연속 증가",
+        "value": "43분기"
+      },
+      "store": "일본 · 맥도날드",
+      "tags": [
+        "02 / 05",
+        "일본 · 외식"
+      ]
+    },
+    {
+      "accent": "#9C36B5",
+      "bg": "#FFF0B8",
+      "chips": [
+        "우베 버터밀크 팬케이크",
+        "우베 휘핑크림·우베 라테",
+        "내년 2월 2일까지 판매"
+      ],
+      "clip": {
+        "date": "26.11.23",
+        "outlet": "RestaurantNews",
+        "text": "27일부터 전국 매장에서 판대요",
+        "type": "기사"
+      },
+      "date": "11.27 출시",
+      "illus": "cheese",
+      "illus_bg": "#FFF8DB",
+      "illus_svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"200\" cy=\"350\" rx=\"160\" ry=\"18\" fill=\"#16131A\" opacity=\".18\"/><ellipse cx=\"200\" cy=\"300\" rx=\"150\" ry=\"30\" fill=\"#FFF\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M80 280 q0 -30 120 -30 q120 0 120 30 q0 25 -120 25 q-120 0 -120 -25z\" fill=\"#9C36B5\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M85 240 q0 -30 115 -30 q115 0 115 30 q0 25 -115 25 q-115 0 -115 -25z\" fill=\"#AE3EC9\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M90 200 q0 -30 110 -30 q110 0 110 30 q0 25 -110 25 q-110 0 -110 -25z\" fill=\"#BE4BDB\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M140 175 q-10 -40 30 -45 q10 -35 45 -25 q40 -5 35 35 q25 20 0 35z\" fill=\"#E5DBFF\" stroke=\"#16131A\" stroke-width=\"8\"/><g fill=\"#4263EB\"><circle cx=\"120\" cy=\"205\" r=\"10\"/><circle cx=\"285\" cy=\"215\" r=\"10\"/><circle cx=\"270\" cy=\"255\" r=\"9\"/></g><g fill=\"#FFF\"><rect x=\"160\" y=\"190\" width=\"10\" height=\"10\" rx=\"3\"/><rect x=\"230\" y=\"196\" width=\"10\" height=\"10\" rx=\"3\"/></g><path transform=\"translate(330 90)\" d=\"M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z\" fill=\"#FFD43B\" stroke=\"#16131A\" stroke-width=\"8\"/></g>",
+      "img_credit": "사진 제공: 스누즈",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.restaurantnews.com/snooze-eatery-holiday-menu-ube-pancakes-pork-belly-benny-112326/",
+      "img_url": "https://www.restaurantnews.com/wp-content/uploads/2026/11/Snooze-Eatery-Holiday-Menu-Ube-Pancakes-Pork-Belly-Benny-feature.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "우베(Ube) 팬케이크·라테",
+      "note": "우베는 필리핀에서 즐겨 먹는 보라색 참마예요. 미국 브런치 체인이 이 낯선 재료를 팬케이크와 라테로 친숙하게 풀었어요.",
+      "q": "필리핀 보라 참마가<br>미국 브런치 주인공이에요",
+      "src": "출처: RestaurantNews · FSR(2026.11.23)",
+      "stat": {
+        "cap": "스누즈 발표 · 2026.11.23",
+        "label": "미국 전역 매장 수",
+        "value": "약 70곳"
+      },
+      "store": "미국 · 스누즈",
+      "tags": [
+        "03 / 05",
+        "미국 · 브런치"
+      ]
+    },
+    {
+      "accent": "#6C63FF",
+      "bg": "#D9CCFF",
+      "chips": [
+        "원조는 '더트앤웜즈' 케이크",
+        "쿠키 크럼블 흙·젤리 지렁이",
+        "'초코딥하게파바' 30종 중"
+      ],
+      "clip": {
+        "date": "26.11.27",
+        "outlet": "이코노뉴스",
+        "text": "미국 핼러윈 케이크를 국내용으로 바꿨대요",
+        "type": "기사"
+      },
+      "date": "11.27 발표",
+      "illus": "cheese",
+      "illus_bg": "#EEE8FF",
+      "illus_svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"200\" cy=\"350\" rx=\"160\" ry=\"18\" fill=\"#16131A\" opacity=\".18\"/><path d=\"M70 170 l260 -40 l0 170 l-260 40z\" fill=\"#3B2A22\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M70 230 l260 -40 M70 280 l260 -40\" stroke=\"#F8F0E3\" stroke-width=\"16\"/><path d=\"M70 170 l260 -40 l0 170 l-260 40z\" fill=\"none\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M70 170 q60 -35 130 -30 q70 -20 130 -10 l-260 40z\" fill=\"#5C3A21\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M150 150 q20 -50 50 -20 q30 30 55 -15\" fill=\"none\" stroke=\"#16131A\" stroke-width=\"26\"/><path d=\"M150 150 q20 -50 50 -20 q30 30 55 -15\" fill=\"none\" stroke=\"#FF6B6B\" stroke-width=\"14\"/><path d=\"M200 140 q10 -10 5 -20\" fill=\"none\" stroke=\"#69DB7C\" stroke-width=\"10\"/><g fill=\"#8B5A2B\"><circle cx=\"110\" cy=\"160\" r=\"6\"/><circle cx=\"280\" cy=\"135\" r=\"6\"/><circle cx=\"240\" cy=\"150\" r=\"5\"/></g><path transform=\"translate(330 300)\" d=\"M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z\" fill=\"#FFD43B\" stroke=\"#16131A\" stroke-width=\"8\"/></g>",
+      "img_credit": "사진 제공: 파리바게뜨",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.econonews.co.kr/news/articleView.html?idxno=447839",
+      "img_url": "https://cdn.econonews.co.kr/news/photo/202611/447839_377576_2816.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "미국에서 온 블랙초코 케이크",
+      "note": "미국 매장에서 핼러윈에 팔던 '흙과 지렁이' 케이크를 한국 연말용으로 다듬었어요. 해외에서 먼저 통한 메뉴를 거꾸로 들여온 셈이에요.",
+      "q": "매장당 100개 넘게 팔린<br>미국 케이크가 왔어요",
+      "src": "출처: 이코노뉴스(2026.11.27) · 이투데이(2026.11.29)",
+      "stat": {
+        "cap": "핼러윈 시즌 · 파리바게뜨 발표",
+        "label": "美 매장당 판매량",
+        "value": "100개+"
+      },
+      "store": "파리바게뜨",
+      "tags": [
+        "04 / 05",
+        "국내 · 베이커리"
+      ]
+    },
+    {
+      "accent": "#1C7ED6",
+      "bg": "#B9DCFF",
+      "chips": [
+        "단일 품종 엘라(ELLA) 홉",
+        "켈리는 덴마크 유기농 맥아",
+        "대형마트 등 한정 수량"
+      ],
+      "clip": {
+        "date": "26.11.23",
+        "outlet": "뉴스1",
+        "text": "호주 태즈메이니아 맥아·홉만 썼대요",
+        "type": "기사"
+      },
+      "date": "11.23 출시",
+      "illus": "basket",
+      "illus_bg": "#E3F0FF",
+      "illus_svg": "<g stroke-linejoin=\"round\" stroke-linecap=\"round\"><ellipse cx=\"200\" cy=\"350\" rx=\"160\" ry=\"18\" fill=\"#16131A\" opacity=\".18\"/><path d=\"M120 110 h150 l-15 230 h-120z\" fill=\"#FFC94A\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M110 115 q0 -45 45 -40 q15 -30 50 -20 q35 -15 55 15 q35 0 25 45z\" fill=\"#FFF\" stroke=\"#16131A\" stroke-width=\"8\"/><g fill=\"#FFF3BF\"><circle cx=\"165\" cy=\"200\" r=\"8\"/><circle cx=\"210\" cy=\"250\" r=\"7\"/><circle cx=\"180\" cy=\"290\" r=\"6\"/></g><path d=\"M310 330 q-10 -120 20 -220\" fill=\"none\" stroke=\"#16131A\" stroke-width=\"8\"/><g fill=\"#F4B860\" stroke=\"#16131A\" stroke-width=\"8\"><ellipse cx=\"315\" cy=\"150\" rx=\"14\" ry=\"24\"/><ellipse cx=\"345\" cy=\"185\" rx=\"14\" ry=\"24\"/><ellipse cx=\"310\" cy=\"215\" rx=\"14\" ry=\"24\"/><ellipse cx=\"340\" cy=\"250\" rx=\"14\" ry=\"24\"/></g><path d=\"M60 230 q-20 40 10 70 q30 -30 10 -70z\" fill=\"#8CE99A\" stroke=\"#16131A\" stroke-width=\"8\"/><path d=\"M80 230 q30 30 0 75 q-20 -35 0 -75z\" fill=\"#51CF66\" stroke=\"#16131A\" stroke-width=\"8\"/><path transform=\"translate(80 80)\" d=\"M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z\" fill=\"#FFD43B\" stroke=\"#16131A\" stroke-width=\"8\"/></g>",
+      "img_credit": "사진 제공: 하이트진로",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.news1.kr/industry/distribution/6362322",
+      "img_url": "https://i3n.news1.kr/system/photos/2026/11/23/8227344/high.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "테라 싱글몰트·켈리 유기농",
+      "note": "2022년부터 해마다 내는 연말 한정판으로 올해 5년째예요. 맛 설명보다 '원료가 어디서 자랐는지'를 앞세우고, 포장 QR로 과정을 보여줘요.",
+      "q": "맥주 한 캔에<br>호주 섬 맥아·홉 100%",
+      "src": "출처: 뉴스1 · 인사이트(2026.11.23)",
+      "stat": {
+        "cap": "테라 싱글몰트 · 하이트진로 발표",
+        "label": "태즈메이니아 맥아·홉",
+        "value": "100%"
+      },
+      "store": "하이트진로",
+      "tags": [
+        "05 / 05",
+        "국내 · 주류"
+      ]
+    },
+    {
+      "bars": {
+        "cap": "%, 2026년 1~6월 전년 대비 · 유통뉴스",
+        "max": 8,
+        "prefix": "+",
+        "rows": [
+          [
+            "43분기 연속 증가 중",
+            5.9,
+            "#A8EFD2"
+          ]
+        ],
+        "title": "日 맥도날드 기존점 매출"
+      },
+      "bg": "#2B2140",
+      "cta": "여러분은 '어디 맛'에 끌려 산 신상이 있나요?",
+      "kind": "insight",
+      "points": [
+        "쓰촨·우베, 남의 나라 맛을 빌려요",
+        "미국에서 통한 케이크가 거꾸로 와요",
+        "맥주는 원료 산지 100%를 내걸어요"
+      ],
+      "src": "출처: NRN · 임프레스 · RestaurantNews · 이코노뉴스 · 뉴스1 · 유통뉴스",
+      "tags": [
+        "관찰 노트",
+        "VOL.17"
+      ],
+      "title": "맛의 <em>고향</em>이<br>새 판매 무기예요"
+    }
+  ]
+}
