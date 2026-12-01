@@ -1,0 +1,251 @@
+{
+  "issue": "VOL.18 · 2026.12.02",
+  "reel_outro": "올 연말 첫 잔, 뭘로 할까요?",
+  "slides": [
+    {
+      "bg": "#FFD43B",
+      "illus": "basket",
+      "illus_bg": "#FFF7E4",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='350' rx='160' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(10 30) scale(0.5)'><path d='M130 120 h140 l-12 215 q-58 12 -116 0z' fill='#FFC845' stroke='#16131A' stroke-width='8'/><path d='M118 128 q-6 -48 40 -52 q18 -30 52 -18 q30 -24 58 6 q40 2 36 50 q-4 22 -34 18 h-120 q-30 4 -32 -4z' fill='#FFF' stroke='#16131A' stroke-width='8'/><g fill='#FFF' opacity='.85'><circle cx='170' cy='200' r='7'/><circle cx='215' cy='250' r='6'/><circle cx='185' cy='290' r='5'/><circle cx='235' cy='180' r='5'/></g><path d='M150 160 v140' stroke='#FFE9A8' stroke-width='10'/></g><g transform='translate(100 10) scale(0.5)'><g transform='translate(0 0) scale(1)'><path d='M180 40 h40 v60 q40 30 40 80 v150 q0 14 -14 14 h-92 q-14 0 -14 -14 v-150 q0 -50 40 -80z' fill='#2F9E44' stroke='#16131A' stroke-width='8'/><rect x='174' y='26' width='52' height='22' rx='6' fill='#E9ECEF' stroke='#16131A' stroke-width='8'/><path d='M160 190 v120' stroke='#FFF' stroke-width='10' opacity='.6'/></g></g><g transform='translate(200 10) scale(0.5)'><path d='M160 70 q-40 70 -10 150 q20 50 10 90 l-10 25 h100 l-10 -25 q-10 -40 10 -90 q30 -80 -10 -150z' fill='#F5B83D' stroke='#16131A' stroke-width='8'/><path d='M150 80 q-10 -36 30 -36 q20 -24 46 -4 q36 -6 30 40z' fill='#FFF' stroke='#16131A' stroke-width='8'/><path d='M150 335 h100' stroke='#16131A' stroke-width='8'/><path d='M172 120 q-14 60 4 140' stroke='#FFE3A0' stroke-width='10' fill='none'/></g><g transform='translate(40 170) scale(0.5)'><path d='M130 90 h140 l-8 60 q-6 30 4 60 l-12 125 q-58 12 -116 0 l-12 -125 q10 -30 4 -60z' fill='#2A1A14' stroke='#16131A' stroke-width='8'/><path d='M131 92 h138 l-4 34 h-130z' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><path d='M152 170 q-6 60 6 140' stroke='#5A3A2C' stroke-width='10' fill='none'/></g><g transform='translate(190 175) scale(0.5)'><path d='M110 90 h180 l-90 120z' fill='#FF8FA3' stroke='#16131A' stroke-width='8'/><path d='M200 210 v110 M150 325 h100' stroke='#16131A' stroke-width='8'/><path d='M135 110 h130' stroke='#FFD0DA' stroke-width='10'/><g transform='translate(275 95)'><circle r='42' fill='#FFE066' stroke='#16131A' stroke-width='8'/><circle r='28' fill='#FFF3BF' stroke='#16131A' stroke-width='5'/><path d='M0 -28 v56 M-28 0 h56 M-20 -20 l40 40 M20 -20 l-40 40' stroke='#FCC419' stroke-width='4'/></g><path d='M160 40 l40 110' stroke='#4DABF7' stroke-width='10'/><g fill='#C3FAE8' stroke='#16131A' stroke-width='5'><rect x='160' y='120' width='24' height='24' rx='4' transform='rotate(15 172 132)'/><rect x='200' y='130' width='22' height='22' rx='4'/></g></g><path transform='translate(190 200) scale(0.8)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kicker": "12월 1주 · 트렌드 키워드",
+      "kind": "cover",
+      "list": [
+        "카스 제로 6.4만 곳",
+        "테라 제로 400만 캔",
+        "日 아사히 제로 밀맥주",
+        "기네스 0.0 +41%",
+        "美 NA 구매자 93%"
+      ],
+      "sub": "식당·펍·집에서 '0.0' 고르는 손님이 늘어요",
+      "tags": [
+        "VOL.18",
+        "12.02"
+      ],
+      "title": "<em>건배</em>는 그대로,<br><em>알코올</em>만 빼요"
+    },
+    {
+      "accent": "#D9480F",
+      "bg": "#FFB199",
+      "chips": [
+        "외식업소용 병 2024년 출시",
+        "26년 5월 알코올 제거 리뉴얼",
+        "무알맥 판매액 점유율 43.5%"
+      ],
+      "clip": {
+        "date": "26.10.26",
+        "outlet": "CEO스코어데일리",
+        "text": "카스 제로가 식당 6.4만 곳에서 팔린대요",
+        "type": "기사"
+      },
+      "date": "10.26 보도",
+      "illus": "yogurt",
+      "illus_bg": "#FFE3D3",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='350' rx='160' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(70 10) scale(0.95)'><path d='M180 40 h40 v60 q40 30 40 80 v150 q0 14 -14 14 h-92 q-14 0 -14 -14 v-150 q0 -50 40 -80z' fill='#4DABF7' stroke='#16131A' stroke-width='8'/><rect x='174' y='26' width='52' height='22' rx='6' fill='#E9ECEF' stroke='#16131A' stroke-width='8'/><path d='M160 190 v120' stroke='#FFF' stroke-width='10' opacity='.6'/></g><g transform='translate(150 40) scale(0.8)'><path d='M130 120 h140 l-12 215 q-58 12 -116 0z' fill='#FFC845' stroke='#16131A' stroke-width='8'/><path d='M118 128 q-6 -48 40 -52 q18 -30 52 -18 q30 -24 58 6 q40 2 36 50 q-4 22 -34 18 h-120 q-30 4 -32 -4z' fill='#FFF' stroke='#16131A' stroke-width='8'/><g fill='#FFF' opacity='.85'><circle cx='170' cy='200' r='7'/><circle cx='215' cy='250' r='6'/><circle cx='185' cy='290' r='5'/><circle cx='235' cy='180' r='5'/></g><path d='M150 160 v140' stroke='#FFE9A8' stroke-width='10'/></g><path transform='translate(80 90) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 오비맥주",
+      "img_pos": "50% 50%",
+      "img_referer": "https://news.tf.co.kr/read/economy/2358962.htm",
+      "img_url": "https://img.tf.co.kr/article/home/2026/08/27/202674291787823273.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "카스 제로 외식업소 확대",
+      "note": "알코올 1% 미만 논알코올은 2024년부터 식당·주점에서도 팔 수 있게 됐어요. 안 마시는 사람도 같은 '맥주 한 잔'으로 건배에 껴요.",
+      "q": "식당 6.4만 곳<br>메뉴판에 '제로'가 왔어요",
+      "src": "출처: CEO스코어데일리(2026.10.26) · 더팩트(2026.08.27)",
+      "stat": {
+        "cap": "26년 5월 기준 · CEO스코어데일리",
+        "label": "카스 제로 판매 식당",
+        "value": "6.4만 곳"
+      },
+      "store": "오비맥주",
+      "tags": [
+        "01 / 05",
+        "국내 · 주류"
+      ]
+    },
+    {
+      "accent": "#0CA678",
+      "bg": "#A8EFD2",
+      "chips": [
+        "알코올 0.00% 맥주맛 음료",
+        "7월 병 330·500ml 추가",
+        "하이트제로 25년 매출 +21.8%"
+      ],
+      "clip": {
+        "date": "26.07.06",
+        "outlet": "한국경제",
+        "text": "하루 평균 4만 캔꼴로 팔렸대요",
+        "type": "기사"
+      },
+      "date": "03월 출시",
+      "illus": "yogurt",
+      "illus_bg": "#E3FAF0",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='350' rx='160' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(-50 10) scale(0.95)'><path d='M180 40 h40 v60 q40 30 40 80 v150 q0 14 -14 14 h-92 q-14 0 -14 -14 v-150 q0 -50 40 -80z' fill='#2F9E44' stroke='#16131A' stroke-width='8'/><rect x='174' y='26' width='52' height='22' rx='6' fill='#E9ECEF' stroke='#16131A' stroke-width='8'/><path d='M160 190 v120' stroke='#FFF' stroke-width='10' opacity='.6'/></g><g transform='translate(150 40) scale(0.8)'><path d='M130 120 h140 l-12 215 q-58 12 -116 0z' fill='#FFC845' stroke='#16131A' stroke-width='8'/><path d='M118 128 q-6 -48 40 -52 q18 -30 52 -18 q30 -24 58 6 q40 2 36 50 q-4 22 -34 18 h-120 q-30 4 -32 -4z' fill='#FFF' stroke='#16131A' stroke-width='8'/><g fill='#FFF' opacity='.85'><circle cx='170' cy='200' r='7'/><circle cx='215' cy='250' r='6'/><circle cx='185' cy='290' r='5'/><circle cx='235' cy='180' r='5'/></g><path d='M150 160 v140' stroke='#FFE9A8' stroke-width='10'/></g><path transform='translate(330 80) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 하이트진로음료",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.news1.kr/amp/industry/distribution/6106351",
+      "img_url": "https://i3n.news1.kr/system/photos/2026/3/19/7804733/high.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "테라 제로(0.00)",
+      "note": "대표 맥주 이름을 그대로 단 무알코올이에요. '맥주맛 음료'가 아니라 익숙한 브랜드를 고르듯 손이 가게 만들었어요.",
+      "q": "2.2초에 한 캔,<br>안 취하는 테라가 팔렸어요",
+      "src": "출처: 한국경제(2026.07.06) · 뉴스1(2026.03.19) · 데일리안(2026.06.17)",
+      "stat": {
+        "cap": "하이트진로음료 발표 · 한국경제",
+        "label": "출시 100일 판매량",
+        "value": "400만 캔"
+      },
+      "store": "하이트진로음료",
+      "tags": [
+        "02 / 05",
+        "국내 · 주류"
+      ]
+    },
+    {
+      "accent": "#E67700",
+      "bg": "#FFF0B8",
+      "chips": [
+        "350ml 캔 · 수량 한정",
+        "맥주 양조 뒤 알코올 제거",
+        "日 시장 1,050억 엔 전망"
+      ],
+      "clip": {
+        "date": "26.10.25",
+        "outlet": "Impress Watch",
+        "text": "11월 17일 전국 수량 한정으로 나온대요",
+        "type": "기사"
+      },
+      "date": "11.17 출시",
+      "illus": "yogurt",
+      "illus_bg": "#FFF8DB",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='350' rx='160' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(90 330) scale(1)'><g transform='translate(0 0) rotate(-15)'><path d='M0 0 v-150' stroke='#16131A' stroke-width='8'/><ellipse cx='-14' cy='-60' rx='12' ry='20' transform='rotate(-25 -14 -60)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='14' cy='-60' rx='12' ry='20' transform='rotate(25 14 -60)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='-14' cy='-86' rx='12' ry='20' transform='rotate(-25 -14 -86)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='14' cy='-86' rx='12' ry='20' transform='rotate(25 14 -86)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='-14' cy='-112' rx='12' ry='20' transform='rotate(-25 -14 -112)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='14' cy='-112' rx='12' ry='20' transform='rotate(25 14 -112)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='-14' cy='-138' rx='12' ry='20' transform='rotate(-25 -14 -138)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='14' cy='-138' rx='12' ry='20' transform='rotate(25 14 -138)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/></g></g><path d='M160 70 q-40 70 -10 150 q20 50 10 90 l-10 25 h100 l-10 -25 q-10 -40 10 -90 q30 -80 -10 -150z' fill='#F5B83D' stroke='#16131A' stroke-width='8'/><path d='M150 80 q-10 -36 30 -36 q20 -24 46 -4 q36 -6 30 40z' fill='#FFF' stroke='#16131A' stroke-width='8'/><path d='M150 335 h100' stroke='#16131A' stroke-width='8'/><path d='M172 120 q-14 60 4 140' stroke='#FFE3A0' stroke-width='10' fill='none'/><g transform='translate(310 330) scale(1)'><g transform='translate(0 0) rotate(15)'><path d='M0 0 v-150' stroke='#16131A' stroke-width='8'/><ellipse cx='-14' cy='-60' rx='12' ry='20' transform='rotate(-25 -14 -60)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='14' cy='-60' rx='12' ry='20' transform='rotate(25 14 -60)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='-14' cy='-86' rx='12' ry='20' transform='rotate(-25 -14 -86)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='14' cy='-86' rx='12' ry='20' transform='rotate(25 14 -86)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='-14' cy='-112' rx='12' ry='20' transform='rotate(-25 -14 -112)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='14' cy='-112' rx='12' ry='20' transform='rotate(25 14 -112)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='-14' cy='-138' rx='12' ry='20' transform='rotate(-25 -14 -138)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/><ellipse cx='14' cy='-138' rx='12' ry='20' transform='rotate(25 14 -138)' fill='#F2C14E' stroke='#16131A' stroke-width='6'/></g></g><path transform='translate(320 70) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "아사히 제로 바이젠 테이스트",
+      "note": "맥주를 먼저 빚고 알코올만 빼는 방식으로 맛 차이를 줄였어요. 이제 무알코올도 라거·밀맥주처럼 '스타일'을 골라 마셔요.",
+      "q": "아사히 제로 +81%,<br>다음 타자는 밀맥주예요",
+      "src": "출처: Impress Watch(2026.10.25) · 닛칸공업신문(2026.01.03)",
+      "stat": {
+        "cap": "25년 1~8월 전년비 · 닛칸공업신문",
+        "label": "아사히 제로 판매량",
+        "value": "+81%"
+      },
+      "store": "일본 · 아사히맥주",
+      "tags": [
+        "03 / 05",
+        "해외 · 일본"
+      ]
+    },
+    {
+      "accent": "#6C63FF",
+      "bg": "#D9CCFF",
+      "chips": [
+        "펍·식당·호텔 4,000곳+",
+        "€3천만(약 436억 원) 투자",
+        "2024년엔 +47%"
+      ],
+      "clip": {
+        "date": "26.11.09",
+        "outlet": "Irish Examiner",
+        "text": "펍에서 0.0 판매가 40% 넘게 늘었대요",
+        "type": "기사"
+      },
+      "date": "11.09 발표",
+      "illus": "yogurt",
+      "illus_bg": "#EEE8FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='350' rx='160' ry='16' fill='#16131A' opacity='.18'/><path d='M130 90 h140 l-8 60 q-6 30 4 60 l-12 125 q-58 12 -116 0 l-12 -125 q10 -30 4 -60z' fill='#2A1A14' stroke='#16131A' stroke-width='8'/><path d='M131 92 h138 l-4 34 h-130z' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><path d='M152 170 q-6 60 6 140' stroke='#5A3A2C' stroke-width='10' fill='none'/><g transform='translate(320 90) scale(1)'><g fill='#51CF66' stroke='#16131A' stroke-width='7'><circle cx='0' cy='-22' r='20'/><circle cx='-21' cy='6' r='20'/><circle cx='21' cy='6' r='20'/></g><path d='M0 10 q6 30 18 44' stroke='#16131A' stroke-width='7' fill='none'/></g><path transform='translate(80 90) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 디아지오",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.irishcentral.com/culture/food-drink/guinness-0-0-ireland.amp",
+      "img_url": "https://www.irishcentral.com/uploads/article-v2/2026/11/170731/MI_Guinness_0.0_zero_via_Diageo.jpg?t=1794221535",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "기네스 0.0 설비 투자 확대",
+      "note": "더블린 양조장에 무알코올 설비를 더 들여요. 펍이 '안 마시는 손님'도 같은 잔으로 붙잡고 있어요.",
+      "q": "펍의 흑맥주 한 파인트,<br>0.0이 41% 더 팔렸어요",
+      "src": "출처: Irish Examiner · IrishCentral(2026.11.09)",
+      "stat": {
+        "cap": "2025년 아일랜드 · 디아지오 발표",
+        "label": "기네스 0.0 판매",
+        "value": "+41%"
+      },
+      "store": "아일랜드 · 기네스",
+      "tags": [
+        "04 / 05",
+        "해외 · 아일랜드"
+      ]
+    },
+    {
+      "accent": "#1C7ED6",
+      "bg": "#B9DCFF",
+      "chips": [
+        "52주 매출 $11.2억 +12.3%",
+        "NA 스피릿 +30% · 와인 +17%",
+        "NA 맥주 +8.9% vs 크래프트 -4.1%"
+      ],
+      "clip": {
+        "date": "26.11.19",
+        "outlet": "FoodNavigator",
+        "text": "성장은 느려져도 주류 매대에 자리잡았대요",
+        "type": "기사"
+      },
+      "date": "11.19 보도",
+      "illus": "yogurt",
+      "illus_bg": "#E3F0FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='350' rx='160' ry='16' fill='#16131A' opacity='.18'/><path d='M110 90 h180 l-90 120z' fill='#FF8FA3' stroke='#16131A' stroke-width='8'/><path d='M200 210 v110 M150 325 h100' stroke='#16131A' stroke-width='8'/><path d='M135 110 h130' stroke='#FFD0DA' stroke-width='10'/><g transform='translate(275 95)'><circle r='42' fill='#FFE066' stroke='#16131A' stroke-width='8'/><circle r='28' fill='#FFF3BF' stroke='#16131A' stroke-width='5'/><path d='M0 -28 v56 M-28 0 h56 M-20 -20 l40 40 M20 -20 l-40 40' stroke='#FCC419' stroke-width='4'/></g><path d='M160 40 l40 110' stroke='#4DABF7' stroke-width='10'/><g fill='#C3FAE8' stroke='#16131A' stroke-width='5'><rect x='160' y='120' width='24' height='24' rx='4' transform='rotate(15 172 132)'/><rect x='200' y='130' width='22' height='22' rx='4'/></g><path transform='translate(80 250) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "성인용 NA 음료 약 1.5조 원",
+      "note": "끊으려는 게 아니라 자리마다 골라 마시는 거예요. 저녁 집에서(54%), 모임에서(50%) 무알코올을 꺼내요.",
+      "q": "무알코올 사는 사람<br>93%는 술도 마셔요",
+      "src": "출처: FoodNavigator(2026.11.19, NIQ·Dry Atlas) · Vinetur(2026.11.12, NIQ)",
+      "stat": {
+        "cap": "Dry Atlas 설문 782명 · 최근 6개월",
+        "label": "NA 구매자 중 음주자",
+        "value": "93%"
+      },
+      "store": "미국 · 무알코올 음료",
+      "tags": [
+        "05 / 05",
+        "해외 · 미국"
+      ]
+    },
+    {
+      "bars": {
+        "cap": "% · 유로모니터(데일리안 인용) · 27년은 전망",
+        "max": 150,
+        "prefix": "+",
+        "rows": [
+          [
+            "2023 · 644억 원",
+            55.2,
+            "#FFB199"
+          ],
+          [
+            "2024 · 704억 원",
+            69.6,
+            "#A8EFD2"
+          ],
+          [
+            "2027 전망 · 956억 원",
+            130.4,
+            "#D9CCFF"
+          ]
+        ],
+        "title": "국내 무알맥 시장, 2021년(415억 원) 대비"
+      },
+      "bg": "#2B2140",
+      "cta": "송년회에서 무알코올 한 잔, 시켜본 적 있나요?",
+      "kind": "insight",
+      "points": [
+        "국내 무알맥 3년 새 +32.6%",
+        "남성 구매액이 여성을 앞질렀어요",
+        "식당 판매 허용 뒤 외식으로 확장"
+      ],
+      "src": "출처: 데일리안(2026.06.17·07.01, 유로모니터) · 아시아경제(2026.07.14) · CEO스코어데일리(2026.10.26)",
+      "tags": [
+        "관찰 노트",
+        "VOL.18"
+      ],
+      "title": "안 취하는 맥주,<br><em>1천억</em> 시장 코앞이에요"
+    }
+  ]
+}
