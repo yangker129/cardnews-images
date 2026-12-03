@@ -1,0 +1,237 @@
+{
+  "issue": "VOL.19 · 2026.12.04",
+  "reel_outro": "여러분 회사라면 뭐부터 바꿀까요?",
+  "slides": [
+    {
+      "bg": "#FFD43B",
+      "illus": "basket",
+      "illus_bg": "#FFF7E4",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(10 20) scale(0.46)'><path d='M168 330 q-80 -70 -40 -210 q30 90 72 130z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><g transform='rotate(10 200 190)'><ellipse cx='200' cy='190' rx='54' ry='132' fill='#FFD43B' stroke='#16131A' stroke-width='8'/><path d='M160 112h80M150 152h100M148 192h104M150 232h100M162 272h76M178 72v236M200 60v260M222 72v236' stroke='#E8A400' stroke-width='5' fill='none'/></g><path d='M236 330 q80 -60 52 -200 q-36 90 -84 130z' fill='#40C057' stroke='#16131A' stroke-width='8'/></g><g transform='translate(110 0) scale(0.46)'><circle cx='200' cy='205' r='125' fill='#E0A96D' stroke='#16131A' stroke-width='8'/><path d='M92 190 q8 -104 108 -104 q100 0 108 100 q-14 26 -34 6 q-16 36 -44 4 q-26 34 -52 2 q-24 32 -48 -2 q-20 26 -38 -6z' fill='#FF6FAE' stroke='#16131A' stroke-width='8'/><circle cx='200' cy='190' r='34' fill='#EEE8FF' stroke='#16131A' stroke-width='8'/><g stroke-width='9'><path d='M140 140l14 -10' stroke='#4DABF7'/><path d='M250 128l12 10' stroke='#FFD43B'/><path d='M150 210l16 4' stroke='#40C057'/><path d='M262 200l10 -12' stroke='#7048E8'/><path d='M196 120h18' stroke='#FFF'/><path d='M236 240l14 4' stroke='#FFF'/></g></g><g transform='translate(210 20) scale(0.46)'><path d='M176 40 q-18 24 0 48 q18 24 0 48M226 40 q-18 24 0 48 q18 24 0 48' stroke='#16131A' stroke-width='7' fill='none' opacity='.35'/><path d='M60 190 h280 q-6 140 -140 140 q-134 0 -140 -140z' fill='#F03E3E' stroke='#16131A' stroke-width='8'/><ellipse cx='200' cy='190' rx='140' ry='38' fill='#F5D7A1' stroke='#16131A' stroke-width='8'/><path d='M92 192 q30 -24 60 0 t60 0 t60 0 t40 -6M110 206 q30 -20 60 0 t60 0 t60 0' stroke='#FFF' stroke-width='12' fill='none'/><circle cx='262' cy='178' r='14' fill='#69DB7C' stroke='#16131A' stroke-width='6'/><path d='M250 100 l90 -60M270 112 l90 -60' stroke='#B5651D' stroke-width='10'/><path d='M110 260 q90 40 180 0' stroke='#FFF' stroke-width='9' fill='none' opacity='.6'/></g><g transform='translate(50 170) scale(0.46)'><g transform='rotate(-18 150 210)'><path d='M70 220 q0 -100 90 -100 q60 0 70 60 q6 50 -50 80 q-60 30 -110 -40z' fill='#E8590C' stroke='#16131A' stroke-width='8'/><rect x='200' y='192' width='70' height='28' rx='12' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><circle cx='278' cy='192' r='16' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><circle cx='278' cy='222' r='16' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/></g><g transform='translate(150 90) rotate(22 150 210)'><path d='M70 220 q0 -100 90 -100 q60 0 70 60 q6 50 -50 80 q-60 30 -110 -40z' fill='#FD7E14' stroke='#16131A' stroke-width='8'/><rect x='200' y='192' width='70' height='28' rx='12' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><circle cx='278' cy='192' r='16' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><circle cx='278' cy='222' r='16' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/></g><path d='M110 190 q10 -30 40 -40M250 290 q14 -22 40 -30' stroke='#FFD8A8' stroke-width='9' fill='none'/></g><g transform='translate(200 170) scale(0.46)'><path d='M120 110 h160 l-20 225 q-60 12 -120 0z' fill='#DDF4FF' stroke='#16131A' stroke-width='8'/><path d='M128 170 h144 l-15 162 q-57 11 -114 0z' fill='#8B5A3C'/><path d='M136 250 h128' stroke='#F1E3D3' stroke-width='22' opacity='.8'/><g fill='#FFF' stroke='#16131A' stroke-width='6' opacity='.95'><rect x='150' y='180' width='40' height='40' rx='8' transform='rotate(-10 170 200)'/><rect x='205' y='196' width='38' height='38' rx='8' transform='rotate(12 224 215)'/></g><path d='M120 110 h160 l-20 225 q-60 12 -120 0z' fill='none' stroke='#16131A' stroke-width='8'/><rect x='108' y='92' width='184' height='24' rx='10' fill='#FFF' stroke='#16131A' stroke-width='8'/><path d='M226 96 l30 -76 h30' fill='none' stroke='#16131A' stroke-width='18'/><path d='M226 96 l30 -76 h30' fill='none' stroke='#4DABF7' stroke-width='8'/></g></g>",
+      "kicker": "12월 1주 · F&B 산업 레이더",
+      "kind": "cover",
+      "list": [
+        "GMO 완전표시제 12.31",
+        "美 초가공식품 정의안",
+        "마루가메 우동 -11%",
+        "bhc 11번째 나라 몽골",
+        "7 브루 1,007호점"
+      ],
+      "sub": "라벨·세금·출점, 이번 주 F&B 판이 움직여요",
+      "tags": [
+        "VOL.19",
+        "12.04"
+      ],
+      "title": "<em>룰</em>이 바뀌는 사이<br><em>속도</em> 내는 업계"
+    },
+    {
+      "accent": "#D9480F",
+      "bg": "#FFB199",
+      "chips": [
+        "간장·당류·식용유지류 3종",
+        "기존 포장재 약 6개월 허용",
+        "업계 11개 단체 유예 건의"
+      ],
+      "clip": {
+        "date": "26.12.01",
+        "outlet": "아주경제",
+        "text": "식품업계 11개 단체가 유예를 건의했대요",
+        "type": "기사"
+      },
+      "date": "12.02 발표",
+      "illus": "nuts",
+      "illus_bg": "#FFE3D3",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M168 330 q-80 -70 -40 -210 q30 90 72 130z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><g transform='rotate(10 200 190)'><ellipse cx='200' cy='190' rx='54' ry='132' fill='#FFD43B' stroke='#16131A' stroke-width='8'/><path d='M160 112h80M150 152h100M148 192h104M150 232h100M162 272h76M178 72v236M200 60v260M222 72v236' stroke='#E8A400' stroke-width='5' fill='none'/></g><path d='M236 330 q80 -60 52 -200 q-36 90 -84 130z' fill='#40C057' stroke='#16131A' stroke-width='8'/><g fill='#F3D9A4' stroke='#16131A' stroke-width='6'><ellipse cx='88' cy='326' rx='26' ry='20'/><ellipse cx='126' cy='342' rx='22' ry='17'/><ellipse cx='316' cy='334' rx='26' ry='20'/></g><path transform='translate(330 90) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "GMO 완전표시제 12.31 시행",
+      "note": "정제·발효로 유전자변형 DNA·단백질이 남지 않아도 GMO 원료를 썼다면 표시해야 해요. 업계는 원료 이력 확인과 포장재 교체가 빠듯하다고 했지만, 식약처는 예정대로 간대요.",
+      "q": "GMO 성분이 안 남아도<br>'GMO' 라벨 붙여요",
+      "src": "출처: 아주경제(2026.12.01) · 푸드투데이(2026.12.02·03)",
+      "stat": {
+        "cap": "시행 후 · 식약처 안내 · 푸드투데이",
+        "label": "기존 포장재 사용 허용",
+        "value": "6개월"
+      },
+      "store": "식품의약품안전처",
+      "tags": [
+        "01 / 05",
+        "국내 · 표시 규제"
+      ]
+    },
+    {
+      "accent": "#0CA678",
+      "bg": "#A8EFD2",
+      "chips": [
+        "색소·감미료·보존제 기준",
+        "연구용 · 30일 의견 수렴",
+        "급식 연 90억 끼도 손질"
+      ],
+      "clip": {
+        "date": "26.12.03",
+        "outlet": "글로벌이코노믹",
+        "text": "업계는 진열대 대부분이 해당될까 걱정한대요",
+        "type": "기사"
+      },
+      "date": "12.02 발표",
+      "illus": "basket",
+      "illus_bg": "#E3FAF0",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><circle cx='200' cy='205' r='125' fill='#E0A96D' stroke='#16131A' stroke-width='8'/><path d='M92 190 q8 -104 108 -104 q100 0 108 100 q-14 26 -34 6 q-16 36 -44 4 q-26 34 -52 2 q-24 32 -48 -2 q-20 26 -38 -6z' fill='#FF6FAE' stroke='#16131A' stroke-width='8'/><circle cx='200' cy='190' r='34' fill='#E3FAF0' stroke='#16131A' stroke-width='8'/><g stroke-width='9'><path d='M140 140l14 -10' stroke='#4DABF7'/><path d='M250 128l12 10' stroke='#FFD43B'/><path d='M150 210l16 4' stroke='#40C057'/><path d='M262 200l10 -12' stroke='#7048E8'/><path d='M196 120h18' stroke='#FFF'/><path d='M236 240l14 4' stroke='#FFF'/></g><path transform='translate(330 330) scale(0.9)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "초가공식품 첫 연방 정의안",
+      "note": "인증 색소·무열량 감미료·보존제 같은 원료가 있으면 초가공으로 보는 연구용 기준이에요. 법적 강제력은 없지만 학교 급식 개편안과 함께 나와 업계가 촉각을 세워요.",
+      "q": "마트 진열대 70%가<br>'초가공'에 들 수 있어요",
+      "src": "출처: 미국 농무부 보도자료(2026.12.02) · 글로벌이코노믹(2026.12.03)",
+      "stat": {
+        "cap": "식료품점 제품 · 크래프트하인즈 CEO",
+        "label": "초가공 해당 가능",
+        "value": "70%"
+      },
+      "store": "미국 · 농무부·보건복지부",
+      "tags": [
+        "02 / 05",
+        "미국 · 식품 정책"
+      ]
+    },
+    {
+      "accent": "#E67700",
+      "bg": "#FFF0B8",
+      "chips": [
+        "가케우동 440→390엔",
+        "약 3,610원→3,200원",
+        "매장 식사 세율은 10% 유지"
+      ],
+      "clip": {
+        "date": "26.11.13",
+        "outlet": "아시아경제",
+        "text": "주력 5종을 양은 그대로, 값만 내린대요",
+        "type": "기사"
+      },
+      "date": "11.25 인하",
+      "illus": "burger",
+      "illus_bg": "#FFF8DB",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M176 40 q-18 24 0 48 q18 24 0 48M226 40 q-18 24 0 48 q18 24 0 48' stroke='#16131A' stroke-width='7' fill='none' opacity='.35'/><path d='M60 190 h280 q-6 140 -140 140 q-134 0 -140 -140z' fill='#F03E3E' stroke='#16131A' stroke-width='8'/><ellipse cx='200' cy='190' rx='140' ry='38' fill='#F5D7A1' stroke='#16131A' stroke-width='8'/><path d='M92 192 q30 -24 60 0 t60 0 t60 0 t40 -6M110 206 q30 -20 60 0 t60 0 t60 0' stroke='#FFF' stroke-width='12' fill='none'/><circle cx='262' cy='178' r='14' fill='#69DB7C' stroke='#16131A' stroke-width='6'/><path d='M250 100 l90 -60M270 112 l90 -60' stroke='#B5651D' stroke-width='10'/><path d='M110 260 q90 40 180 0' stroke='#FFF' stroke-width='9' fill='none' opacity='.6'/><path transform='translate(70 90) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "우동 5종 가격 인하",
+      "note": "일본은 내년 4월부터 마트 식료품 소비세를 8%→1%로 내리는 법안을 추진 중인데, 매장 식사는 10% 그대로예요. 외식업계는 손님이 집밥으로 옮겨 갈까 걱정한대요.",
+      "price_label": "가케우동(보통)",
+      "price_tag": "390엔",
+      "q": "물가 오르는데<br>우동값은 50엔 내렸어요",
+      "src": "출처: 아시아경제(2026.11.13) · ASCII(2026.11.12)",
+      "stat": {
+        "cap": "주력 5종 · 11.25부터 · 아시아경제",
+        "label": "최대 인하율",
+        "value": "-11%"
+      },
+      "store": "일본 · 마루가메",
+      "tags": [
+        "03 / 05",
+        "일본 · 외식 가격"
+      ]
+    },
+    {
+      "accent": "#6C63FF",
+      "bg": "#D9CCFF",
+      "chips": [
+        "몽골 10년 내 15곳 목표",
+        "해외 매장 51→59곳(9~11월)",
+        "몽골 입맛 버거도 준비"
+      ],
+      "clip": {
+        "date": "26.12.02",
+        "outlet": "글로벌이코노믹",
+        "text": "3개월 새 해외 매장이 8곳 늘었대요",
+        "type": "기사"
+      },
+      "date": "11.19 계약",
+      "illus": "burger",
+      "illus_bg": "#EEE8FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><g transform='rotate(-18 150 210)'><path d='M70 220 q0 -100 90 -100 q60 0 70 60 q6 50 -50 80 q-60 30 -110 -40z' fill='#E8590C' stroke='#16131A' stroke-width='8'/><rect x='200' y='192' width='70' height='28' rx='12' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><circle cx='278' cy='192' r='16' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><circle cx='278' cy='222' r='16' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/></g><g transform='translate(92 72) rotate(22 150 210)'><path d='M70 220 q0 -100 90 -100 q60 0 70 60 q6 50 -50 80 q-60 30 -110 -40z' fill='#FD7E14' stroke='#16131A' stroke-width='8'/><rect x='200' y='192' width='70' height='28' rx='12' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><circle cx='278' cy='192' r='16' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/><circle cx='278' cy='222' r='16' fill='#FFF3D6' stroke='#16131A' stroke-width='8'/></g><path d='M110 190 q10 -30 40 -40M250 290 q14 -22 40 -30' stroke='#FFD8A8' stroke-width='9' fill='none'/><path transform='translate(80 90) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "몽골 마스터 프랜차이즈 계약",
+      "note": "현지에서 약국 75곳·한국 카페 12곳을 운영하는 유통 기업과 손잡았어요. 베트남·필리핀·인니·미국에서도 3개월 새 매장이 8곳 늘었어요.",
+      "q": "K치킨 한 마리가<br>11번째 나라에 가요",
+      "src": "출처: 글로벌이코노믹(2026.12.02) · 코리아중앙데일리(2026.11.20)",
+      "stat": {
+        "cap": "11월 말 · 9월 51곳 · 글로벌이코노믹",
+        "label": "bhc 해외 매장",
+        "value": "59곳"
+      },
+      "store": "bhc",
+      "tags": [
+        "04 / 05",
+        "국내 · 해외 진출"
+      ]
+    },
+    {
+      "accent": "#1C7ED6",
+      "bg": "#B9DCFF",
+      "chips": [
+        "약 47㎡ 모듈형 가판대",
+        "점포 평균 매출 약 34억 원",
+        "미국 39개 주 · 하루 100만 잔"
+      ],
+      "clip": {
+        "date": "26.11.30",
+        "outlet": "Restaurant Dive",
+        "text": "2023년 초 24곳에서 1,000곳을 넘겼대요",
+        "type": "기사"
+      },
+      "date": "11.30 보도",
+      "illus": "yogurt",
+      "illus_bg": "#E3F0FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M120 110 h160 l-20 225 q-60 12 -120 0z' fill='#DDF4FF' stroke='#16131A' stroke-width='8'/><path d='M128 170 h144 l-15 162 q-57 11 -114 0z' fill='#8B5A3C'/><path d='M136 250 h128' stroke='#F1E3D3' stroke-width='22' opacity='.8'/><g fill='#FFF' stroke='#16131A' stroke-width='6' opacity='.95'><rect x='150' y='180' width='40' height='40' rx='8' transform='rotate(-10 170 200)'/><rect x='205' y='196' width='38' height='38' rx='8' transform='rotate(12 224 215)'/></g><path d='M120 110 h160 l-20 225 q-60 12 -120 0z' fill='none' stroke='#16131A' stroke-width='8'/><rect x='108' y='92' width='184' height='24' rx='10' fill='#FFF' stroke='#16131A' stroke-width='8'/><path d='M226 96 l30 -76 h30' fill='none' stroke='#16131A' stroke-width='18'/><path d='M226 96 l30 -76 h30' fill='none' stroke='#4DABF7' stroke-width='8'/><path transform='translate(320 180) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "드라이브스루 커피 1,007호점",
+      "note": "주문만 받는 작은 모듈형 가판대라 몇 달이면 지어요. 일반 매장은 18개월이 걸리는데, 작게 빨리 여는 방식으로 미국 39개 주에 퍼졌어요.",
+      "q": "24곳이던 커피 가판대<br>4년 만에 1,000곳 넘었어요",
+      "src": "출처: Restaurant Dive(2026.11.30) · QSR Magazine",
+      "stat": {
+        "cap": "11.30 · 2023년 초 24곳 · 레스토랑다이브",
+        "label": "7 브루 매장 수",
+        "value": "1,007곳"
+      },
+      "store": "미국 · 7 브루",
+      "tags": [
+        "05 / 05",
+        "미국 · 커피 체인"
+      ]
+    },
+    {
+      "bars": {
+        "cap": "% · 크래프트하인즈 CEO·글로벌이코노믹·아시아경제",
+        "max": 80,
+        "rows": [
+          [
+            "美 진열대 '초가공' 해당 가능",
+            70,
+            "#A8EFD2"
+          ],
+          [
+            "bhc 해외 매장 3개월 증가",
+            15.7,
+            "#D9CCFF"
+          ],
+          [
+            "마루가메 우동 최대 인하",
+            11,
+            "#FFF0B8"
+          ]
+        ],
+        "title": "이번 회차 % 숫자"
+      },
+      "bg": "#2B2140",
+      "cta": "여러분 회사라면 어떤 룰부터 대비할까요?",
+      "kind": "insight",
+      "points": [
+        "라벨·정의·세금, 룰이 바뀌어요",
+        "외식은 값부터 내려 대비해요",
+        "작게·현지 동맹으로 빨리 넓혀요"
+      ],
+      "src": "출처: 미국 농무부(2026.12.02) · 아시아경제(2026.11.13) · 글로벌이코노믹(2026.12.02·03)",
+      "tags": [
+        "관찰 노트",
+        "VOL.19"
+      ],
+      "title": "<em>룰</em>은 정부가 바꾸고<br>속도는 업계가 내요"
+    }
+  ]
+}
