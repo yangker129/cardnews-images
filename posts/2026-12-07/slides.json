@@ -1,0 +1,265 @@
+{
+  "issue": "VOL.20 · 2026.12.07",
+  "reel_outro": "다음엔 어떤 브랜드가 옮겨 갈까요?",
+  "slides": [
+    {
+      "bg": "#FFD43B",
+      "illus": "basket",
+      "illus_bg": "#FFF7E4",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(10 10) scale(0.46)'><rect x='80' y='90' width='230' height='230' rx='34' fill='#D9894A' stroke='#16131A' stroke-width='8' transform='rotate(-8 195 205)'/><g fill='#8A4B1F' opacity='.85'><circle cx='140' cy='150' r='9'/><circle cx='200' cy='130' r='7'/><circle cx='250' cy='170' r='9'/><circle cx='160' cy='215' r='7'/><circle cx='230' cy='235' r='9'/><circle cx='130' cy='270' r='8'/><circle cx='270' cy='265' r='7'/><circle cx='200' cy='285' r='8'/></g><g fill='#FFF3D6'><circle cx='175' cy='175' r='5'/><circle cx='225' cy='205' r='5'/><circle cx='185' cy='250' r='5'/><circle cx='255' cy='130' r='4'/></g><rect x='300' y='270' width='56' height='56' rx='10' fill='#D9894A' stroke='#16131A' stroke-width='8'/></g><g transform='translate(110 0) scale(0.46)'><path d='M200 300 C110 300 70 230 100 170 C125 120 190 120 200 180 C210 120 275 120 300 170 C330 230 290 300 200 300 Z M200 180 L150 290 M200 180 L250 290' fill='none' stroke='#16131A' stroke-width='52'/><path d='M200 300 C110 300 70 230 100 170 C125 120 190 120 200 180 C210 120 275 120 300 170 C330 230 290 300 200 300 Z M200 180 L150 290 M200 180 L250 290' fill='none' stroke='#C97A2B' stroke-width='36'/><g fill='#FFF'><rect x='110' y='190' width='8' height='8' rx='2'/><rect x='150' y='140' width='8' height='8' rx='2'/><rect x='250' y='146' width='8' height='8' rx='2'/><rect x='290' y='210' width='8' height='8' rx='2'/><rect x='196' y='292' width='8' height='8' rx='2'/></g><g transform='translate(320 330) scale(0.8)'><rect x='-34' y='-34' width='68' height='68' rx='8' fill='#FF922B' stroke='#16131A' stroke-width='8'/><circle cx='0' cy='0' r='5' fill='#16131A'/></g></g><g transform='translate(210 10) scale(0.46)'><g transform='translate(200 200) scale(1)'><circle r='120' fill='#2F3B2F' stroke='#16131A' stroke-width='8'/><circle r='98' fill='#FFFFFF' stroke='#16131A' stroke-width='8'/><circle r='52' fill='#FF8C66' stroke='#16131A' stroke-width='8'/><circle cx='-14' cy='-12' r='18' fill='#8CE99A' stroke='#16131A' stroke-width='6'/><circle cx='18' cy='14' r='14' fill='#FFE066' stroke='#16131A' stroke-width='6'/><path d='M-80 -40 q40 -30 80 -6 t80 0' stroke='#F03E3E' stroke-width='12' fill='none'/><circle cx='-40' cy='-70' r='9' fill='#40C057' stroke='#16131A' stroke-width='5'/><circle cx='50' cy='-62' r='9' fill='#40C057' stroke='#16131A' stroke-width='5'/></g></g><g transform='translate(40 175) scale(0.46)'><path d='M120 110 h160 l-20 225 q-60 12 -120 0z' fill='#FFE066' stroke='#16131A' stroke-width='8'/><path d='M128 150 h144' stroke='#FFF' stroke-width='10' opacity='.7'/><g fill='#FFF' opacity='.9'><circle cx='170' cy='210' r='9'/><circle cx='220' cy='250' r='7'/><circle cx='190' cy='290' r='6'/><circle cx='235' cy='190' r='5'/></g><circle cx='290' cy='120' r='56' fill='#FF922B' stroke='#16131A' stroke-width='8'/><circle cx='290' cy='120' r='40' fill='#FFC078' stroke='#16131A' stroke-width='5'/><path d='M290 80v80M250 120h80M262 92l56 56M318 92l-56 56' stroke='#FF922B' stroke-width='5'/></g><g transform='translate(200 175) scale(0.46)'><path d='M110 150 h180 v120 q0 60 -60 60 h-60 q-60 0 -60 -60z' fill='#FFFFFF' stroke='#16131A' stroke-width='8'/><path d='M290 180 q60 0 60 45 q0 45 -60 45' fill='none' stroke='#16131A' stroke-width='8'/><ellipse cx='200' cy='150' rx='90' ry='20' fill='#C08552' stroke='#16131A' stroke-width='8'/><path d='M170 140 q30 10 60 0' stroke='#F1E3D3' stroke-width='8' fill='none'/><path d='M165 110 q-16 -22 0 -44 q16 -22 0 -44M235 110 q-16 -22 0 -44 q16 -22 0 -44' stroke='#16131A' stroke-width='7' fill='none' opacity='.35'/><g fill='#6B3E26' stroke='#16131A' stroke-width='6'><ellipse cx='80' cy='330' rx='22' ry='15'/><ellipse cx='330' cy='336' rx='22' ry='15'/></g></g></g>",
+      "kicker": "12월 2주 · F&B 신상 노트",
+      "kind": "cover",
+      "list": [
+        "시나몬 토스트 빅스퀘어",
+        "치즈잇 프레첼",
+        "불닭 카르보 초밥",
+        "비타500 에너지",
+        "맥심 궁궐 한정판"
+      ],
+      "sub": "시리얼은 과자로, 불닭 소스는 초밥으로 가요",
+      "tags": [
+        "VOL.20",
+        "12.07"
+      ],
+      "title": "<em>간판 브랜드</em>가<br><em>옆 진열대</em>로 가요"
+    },
+    {
+      "accent": "#D9480F",
+      "bg": "#FFB199",
+      "chips": [
+        "시나몬설탕·스모어 2가지 맛",
+        "상자 대신 지퍼 파우치",
+        "1월 월마트·편의점 출시"
+      ],
+      "clip": {
+        "date": "26.12.01",
+        "outlet": "Food Dive",
+        "text": "시리얼을 과자 코너로 옮긴대요",
+        "type": "기사"
+      },
+      "date": "12.01 발표",
+      "illus": "basket",
+      "illus_bg": "#FFE3D3",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><rect x='80' y='90' width='230' height='230' rx='34' fill='#D9894A' stroke='#16131A' stroke-width='8' transform='rotate(-8 195 205)'/><g fill='#8A4B1F' opacity='.85'><circle cx='140' cy='150' r='9'/><circle cx='200' cy='130' r='7'/><circle cx='250' cy='170' r='9'/><circle cx='160' cy='215' r='7'/><circle cx='230' cy='235' r='9'/><circle cx='130' cy='270' r='8'/><circle cx='270' cy='265' r='7'/><circle cx='200' cy='285' r='8'/></g><g fill='#FFF3D6'><circle cx='175' cy='175' r='5'/><circle cx='225' cy='205' r='5'/><circle cx='185' cy='250' r='5'/><circle cx='255' cy='130' r='4'/></g><rect x='300' y='270' width='56' height='56' rx='10' fill='#D9894A' stroke='#16131A' stroke-width='8'/><path transform='translate(330 80)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 제너럴밀스",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.fooddive.com/news/cinnamon-toast-crunch-snack-cereal-general-mills/875900/",
+      "img_url": "https://imgproxy.divecdn.com/-uQtfSVsV275VoTwJhBLm-w6lwwdGR4lxf5dZAz9ePM/g:nowe:42:381/c:2911:1645/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9DaW5uYW1vbl9Ub2FzdF9DcnVuY2hfQmlnX1NxYXVyZXNfSEVST18xLWZvdG9yLTIwMjYxMTMwMTQ1MzMxLmpwZw==.webp",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "시나몬 토스트 크런치 빅스퀘어",
+      "note": "미국 시리얼 물량은 5년째 줄고 있어요. 아침을 거르는 젊은 층을 따라 시리얼을 그릇이 아니라 손으로 집어 먹는 간식으로 바꿨어요.",
+      "q": "시리얼 한 조각을<br>3배 키워 과자로 팔아요",
+      "src": "출처: Food Dive(2026.12.01) · Food Business News",
+      "stat": {
+        "cap": "제너럴밀스 발표 · Food Dive",
+        "label": "원조 조각보다 크기",
+        "value": "3배"
+      },
+      "store": "미국 · 제너럴밀스",
+      "tags": [
+        "01 / 05",
+        "미국 · 식품 제조"
+      ]
+    },
+    {
+      "accent": "#0CA678",
+      "bg": "#A8EFD2",
+      "chips": [
+        "오리지널·파마산 갈릭",
+        "7온스 한 상자 $4.99",
+        "2027년 미국 전역 출시"
+      ],
+      "clip": {
+        "date": "26.12.04",
+        "outlet": "Food Dive",
+        "text": "치즈잇이 프레첼과 합쳐졌대요",
+        "type": "기사"
+      },
+      "date": "12.04 발표",
+      "illus": "nuts",
+      "illus_bg": "#E3FAF0",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M200 300 C110 300 70 230 100 170 C125 120 190 120 200 180 C210 120 275 120 300 170 C330 230 290 300 200 300 Z M200 180 L150 290 M200 180 L250 290' fill='none' stroke='#16131A' stroke-width='52'/><path d='M200 300 C110 300 70 230 100 170 C125 120 190 120 200 180 C210 120 275 120 300 170 C330 230 290 300 200 300 Z M200 180 L150 290 M200 180 L250 290' fill='none' stroke='#C97A2B' stroke-width='36'/><g fill='#FFF'><rect x='110' y='190' width='8' height='8' rx='2'/><rect x='150' y='140' width='8' height='8' rx='2'/><rect x='250' y='146' width='8' height='8' rx='2'/><rect x='290' y='210' width='8' height='8' rx='2'/><rect x='196' y='292' width='8' height='8' rx='2'/></g><g transform='translate(330 320) scale(0.9)'><rect x='-34' y='-34' width='68' height='68' rx='8' fill='#FF922B' stroke='#16131A' stroke-width='8'/><circle cx='0' cy='0' r='5' fill='#16131A'/></g><path transform='translate(70 80)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 마스",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.fooddive.com/news/cheezit-pretzel-buldak-sushi-quest-cinnabon-protein-chip/876426/",
+      "img_url": "https://imgproxy.divecdn.com/0sd4Dxz9fAz5LvFV67JCWsJiRKQby-UZweXGJny4_VI/g:nowe:262:124/c:1564:884/rs:fill:1200:675:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9hc3NldHNfTVMyMDQ1MDg5XzAwMDAwMV9DSV9QcmV0emVsX0tNVi5qcGc=.webp",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "치즈잇 프레첼즈(Pretzlz)",
+      "note": "치즈 크래커 맛에 프레첼의 바삭함을 입혔어요. 이미 강자가 있는 프레첼 시장에, 아는 이름을 들고 들어가는 방식이에요.",
+      "price_label": "7oz 한 상자 $4.99",
+      "price_tag": "약 6.6천원",
+      "q": "치즈 크래커가<br>3.6조 프레첼 판 노려요",
+      "src": "출처: Food Dive(2026.12.04) · Food Business News",
+      "stat": {
+        "cap": "$27억 · 52주(~9.6) · 서카나",
+        "label": "美 프레첼 시장",
+        "value": "3.6조 원"
+      },
+      "store": "미국 · 치즈잇",
+      "tags": [
+        "02 / 05",
+        "미국 · 스낵"
+      ]
+    },
+    {
+      "accent": "#E8590C",
+      "bg": "#FFF0B8",
+      "chips": [
+        "게살샐러드에 카르보 불닭",
+        "할라페뇨 얹은 10피스 롤",
+        "12.9~1.5 일부 매장 한정"
+      ],
+      "clip": {
+        "date": "26.12.04",
+        "outlet": "Supermarket Perimeter",
+        "text": "크로거 초밥 코너에서 4주만 판대요",
+        "type": "기사"
+      },
+      "date": "12.04 발표",
+      "illus": "basket",
+      "illus_bg": "#FFF8DB",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(200 210) scale(1.15)'><circle r='120' fill='#2F3B2F' stroke='#16131A' stroke-width='8'/><circle r='98' fill='#FFFFFF' stroke='#16131A' stroke-width='8'/><circle r='52' fill='#FF8C66' stroke='#16131A' stroke-width='8'/><circle cx='-14' cy='-12' r='18' fill='#8CE99A' stroke='#16131A' stroke-width='6'/><circle cx='18' cy='14' r='14' fill='#FFE066' stroke='#16131A' stroke-width='6'/><path d='M-80 -40 q40 -30 80 -6 t80 0' stroke='#F03E3E' stroke-width='12' fill='none'/><circle cx='-40' cy='-70' r='9' fill='#40C057' stroke='#16131A' stroke-width='5'/><circle cx='50' cy='-62' r='9' fill='#40C057' stroke='#16131A' stroke-width='5'/></g><path transform='translate(330 80)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 불닭(삼양)",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.fooddive.com/news/cheezit-pretzel-buldak-sushi-quest-cinnabon-protein-chip/876426/",
+      "img_url": "https://imgproxy.divecdn.com/rnP6qBqXkhRfiKBYQRxgdMx5IpdPb_iRB_9z8LnPV_A/g:ce/rs:fit:1600:0/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9CdWxkYWstUHJvZHVjdC1JbWFnZS5qcGc=.webp",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "불닭 히트 롤(카르보나라)",
+      "note": "라면 봉지 속 소스가 미국 대형마트 초밥 코너까지 갔어요. 소스 하나로 브랜드가 매대 밖 메뉴로 넓어지는 장면이에요.",
+      "price_label": "롤 하나 $9.99",
+      "price_tag": "약 1.3만원",
+      "q": "라면 소스 불닭이<br>미국 마트 초밥에 들어가요",
+      "src": "출처: Food Dive(2026.12.04) · Supermarket Perimeter · 시사경제",
+      "stat": {
+        "cap": "2026년 3분기 · 삼양식품 실적",
+        "label": "삼양 해외 매출 비중",
+        "value": "83.5%"
+      },
+      "store": "미국 · 불닭",
+      "tags": [
+        "03 / 05",
+        "미국 · 리테일"
+      ]
+    },
+    {
+      "accent": "#6C63FF",
+      "bg": "#D9CCFF",
+      "chips": [
+        "카페인·당류 무첨가",
+        "비타민C 500mg·타우린",
+        "355ml 캔 · 편의점 3사"
+      ],
+      "clip": {
+        "date": "26.12.01",
+        "outlet": "한국경제",
+        "text": "카페인 없이 에너지음료에 도전한대요",
+        "type": "기사"
+      },
+      "date": "12.01 출시",
+      "illus": "yogurt",
+      "illus_bg": "#EEE8FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M120 110 h160 l-20 225 q-60 12 -120 0z' fill='#FFE066' stroke='#16131A' stroke-width='8'/><path d='M128 150 h144' stroke='#FFF' stroke-width='10' opacity='.7'/><g fill='#FFF' opacity='.9'><circle cx='170' cy='210' r='9'/><circle cx='220' cy='250' r='7'/><circle cx='190' cy='290' r='6'/><circle cx='235' cy='190' r='5'/></g><circle cx='290' cy='120' r='56' fill='#FF922B' stroke='#16131A' stroke-width='8'/><circle cx='290' cy='120' r='40' fill='#FFC078' stroke='#16131A' stroke-width='5'/><path d='M290 80v80M250 120h80M262 92l56 56M318 92l-56 56' stroke='#FF922B' stroke-width='5'/><path transform='translate(80 90)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 광동제약",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.koreapost.co.kr/news/articleView.html?idxno=90489",
+      "img_url": "https://cdn.koreapost.co.kr/news/photo/202612/90489_96401_1418.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "비타500 에너지",
+      "note": "카페인을 줄이려는 10~30대를 겨냥했어요. 피로회복 음료로 쌓은 이름을 그대로 들고 에너지음료 냉장고 칸으로 옮겼어요.",
+      "q": "25년 된 비타민 음료가<br>에너지음료로 갈아탔어요",
+      "src": "출처: 한국경제 · 메트로신문(2026.12.01) · 코리아포스트",
+      "stat": {
+        "cap": "2001년 출시 · 한국경제",
+        "label": "비타500 브랜드 나이",
+        "value": "25년"
+      },
+      "store": "광동제약",
+      "tags": [
+        "04 / 05",
+        "국내 · 음료"
+      ]
+    },
+    {
+      "accent": "#1C7ED6",
+      "bg": "#B9DCFF",
+      "chips": [
+        "근정전·부용정·광화문·경회루",
+        "포장에 한국어·영어 설명",
+        "이마트·롯데마트 순차 판매"
+      ],
+      "clip": {
+        "date": "26.12.02",
+        "outlet": "위키트리",
+        "text": "외국인도 궁궐 내력을 알 수 있게 했대요",
+        "type": "기사"
+      },
+      "date": "12.02 출시",
+      "illus": "cheese",
+      "illus_bg": "#E3F0FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M110 150 h180 v120 q0 60 -60 60 h-60 q-60 0 -60 -60z' fill='#FFFFFF' stroke='#16131A' stroke-width='8'/><path d='M290 180 q60 0 60 45 q0 45 -60 45' fill='none' stroke='#16131A' stroke-width='8'/><ellipse cx='200' cy='150' rx='90' ry='20' fill='#C08552' stroke='#16131A' stroke-width='8'/><path d='M170 140 q30 10 60 0' stroke='#F1E3D3' stroke-width='8' fill='none'/><path d='M165 110 q-16 -22 0 -44 q16 -22 0 -44M235 110 q-16 -22 0 -44 q16 -22 0 -44' stroke='#16131A' stroke-width='7' fill='none' opacity='.35'/><g fill='#6B3E26' stroke='#16131A' stroke-width='6'><ellipse cx='80' cy='330' rx='22' ry='15'/><ellipse cx='330' cy='336' rx='22' ry='15'/></g><path transform='translate(330 80)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 동서식품",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.koreapost.co.kr/news/articleView.html?idxno=90489",
+      "img_url": "https://cdn.koreapost.co.kr/news/photo/202612/90489_96398_1136.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "맥심 커피믹스 궁궐 한정판",
+      "note": "외국인 관광객이 많이 찾는 궁궐을 포장에 담고 영어 설명을 넣었어요. 사무실 탕비실 커피가 여행 선물 코너를 노려요.",
+      "q": "커피믹스 한 상자가<br>경복궁 기념품이 됐어요",
+      "src": "출처: 위키트리(2026.12.02) · 코리아포스트 · 코리아타임스",
+      "stat": {
+        "cap": "스틱 기준 · 최근 12개월 · 동서식품",
+        "label": "모카골드 1년 판매",
+        "value": "53억 개"
+      },
+      "store": "동서식품",
+      "tags": [
+        "05 / 05",
+        "국내 · 커피"
+      ]
+    },
+    {
+      "bars": {
+        "cap": "%, 전년 대비 · 서카나 · 삼양식품 3분기",
+        "max": 42,
+        "prefix": "+",
+        "rows": [
+          [
+            "美 프레첼 시장(52주)",
+            2.5,
+            "#A8EFD2"
+          ],
+          [
+            "삼양 해외 매출(3Q)",
+            29.4,
+            "#FFF0B8"
+          ],
+          [
+            "삼양 미국법인 매출(3Q)",
+            36.6,
+            "#FFB199"
+          ]
+        ],
+        "title": "새 진열대로 옮겨 간 숫자"
+      },
+      "bg": "#2B2140",
+      "cta": "여러분이라면 어떤 브랜드를 다른 코너로 옮겨 볼까요?",
+      "kind": "insight",
+      "points": [
+        "시리얼은 아침 대신 간식 코너로 가요",
+        "K소스가 미국 마트 초밥까지 가요",
+        "익숙한 이름으로 새 진열대를 뚫어요"
+      ],
+      "src": "출처: Food Dive · Supermarket Perimeter · 한국경제 · 위키트리 · 시사경제",
+      "tags": [
+        "관찰 노트",
+        "VOL.20"
+      ],
+      "title": "아는 이름이<br>새 시장 <em>입장권</em>이에요"
+    }
+  ]
+}
