@@ -1,0 +1,251 @@
+{
+  "issue": "VOL.21 · 2026.12.09",
+  "reel_outro": "내일 첫 잔은 커피예요, 차예요?",
+  "slides": [
+    {
+      "bg": "#FFD43B",
+      "illus": "basket",
+      "illus_bg": "#FFF7E4",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(0 150) scale(0.5)'><path d='M95 210 h210 q0 110 -105 110 q-105 0 -105 -110z' fill='#495057' stroke='#16131A' stroke-width='8'/><ellipse cx='200' cy='210' rx='105' ry='24' fill='#74B816' stroke='#16131A' stroke-width='8'/><g fill='#C0EB75'><circle cx='170' cy='206' r='6'/><circle cx='205' cy='214' r='5'/><circle cx='232' cy='203' r='6'/><circle cx='190' cy='200' r='4'/></g><path d='M120 250 q20 40 60 52' stroke='#868E96' stroke-width='9' fill='none'/></g><g transform='translate(95 30) scale(0.5)'><path d='M125 110 h150 l-18 220 q-57 12 -114 0z' fill='#D9A066' stroke='#16131A' stroke-width='8'/><path d='M130 170 q35 -20 70 0 q35 20 70 0 l-3 30 q-34 18 -68 0 q-34 -18 -66 0z' fill='#FFF3E0' stroke='#16131A' stroke-width='6'/><rect x='115' y='92' width='170' height='24' rx='10' fill='#FFF' stroke='#16131A' stroke-width='8'/><path d='M220 92 l25 -70' stroke='#16131A' stroke-width='16'/><path d='M220 92 l25 -70' stroke='#FF8787' stroke-width='6'/><g fill='#3B2414' stroke='#16131A' stroke-width='4'><circle cx='165' cy='300' r='11'/><circle cx='195' cy='310' r='11'/><circle cx='225' cy='298' r='11'/><circle cx='180' cy='280' r='10'/><circle cx='212' cy='278' r='10'/></g><path d='M150 215 v60' stroke='#FFF' stroke-width='9' opacity='.55'/></g><g transform='translate(195 40) scale(0.48)'><path d='M125 90 h150 l-18 240 q-57 12 -114 0z' fill='#E9FAEF' stroke='#16131A' stroke-width='8'/><path d='M133 190 h134 l-11 138 q-56 11 -112 0z' fill='#74B816'/><path d='M136 150 h128 l-3 42 h-122z' fill='#FFFFFF'/><path d='M125 90 h150 l-18 240 q-57 12 -114 0z' fill='none' stroke='#16131A' stroke-width='8'/><g fill='#FFF' stroke='#16131A' stroke-width='5' opacity='.9'><rect x='150' y='205' width='34' height='34' rx='6' transform='rotate(12 167 222)'/><rect x='205' y='225' width='32' height='32' rx='6' transform='rotate(-10 221 241)'/></g><path d='M235 90 l30 -70' stroke='#16131A' stroke-width='16'/><path d='M235 90 l30 -70' stroke='#51CF66' stroke-width='6'/><path d='M148 250 v60' stroke='#FFF' stroke-width='9' opacity='.55'/></g><g transform='translate(15 20) scale(0.5)'><path d='M110 140 h170 v150 q0 40 -40 40 h-90 q-40 0 -40 -40z' fill='#F4E3C3' stroke='#16131A' stroke-width='8'/><path d='M280 175 q55 0 55 45 q0 45 -55 45' fill='none' stroke='#16131A' stroke-width='14'/><path d='M280 175 q55 0 55 45 q0 45 -55 45' fill='none' stroke='#F4E3C3' stroke-width='4'/><ellipse cx='195' cy='140' rx='85' ry='20' fill='#C98B4F' stroke='#16131A' stroke-width='8'/><path d='M150 138 q45 -18 90 0' stroke='#FFF3E0' stroke-width='8' fill='none'/><path d='M135 200 v80' stroke='#FFF' stroke-width='10' opacity='.6'/></g><g transform='translate(200 165) scale(0.5)'><ellipse cx='200' cy='250' rx='130' ry='95' fill='#8CC63F' stroke='#16131A' stroke-width='8'/><path d='M120 220 q40 -60 110 -55' stroke='#C0EB75' stroke-width='14' fill='none'/><path d='M200 195 q-50 25 -30 85 q30 35 60 0 q20 -60 -30 -85z' fill='#FF6B6B' stroke='#16131A' stroke-width='7' transform='translate(0 -40)'/><path d='M175 150 l25 12 l25 -12 l-10 -18 l-15 8 l-15 -8z' fill='#51CF66' stroke='#16131A' stroke-width='6'/><g fill='#FFE3E3'><circle cx='190' cy='195' r='4'/><circle cx='210' cy='210' r='4'/><circle cx='195' cy='225' r='4'/></g></g><g transform='translate(205 340) rotate(-20) scale(0.7)'><path d='M0 0 q40 -60 0 -120 q-40 60 0 120z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><path d='M0 -10 v-95' stroke='#2B8A3E' stroke-width='6'/></g><path transform='translate(355 215) scale(0.8)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kicker": "12월 2주 · 트렌드 키워드",
+      "kind": "cover",
+      "list": [
+        "스벅 차이 20만 잔",
+        "中 차지 7,702곳",
+        "캐나다 팀홀튼 말차",
+        "日 말차 스위츠 130종",
+        "말차 가공 100억 원"
+      ],
+      "sub": "차이·밀크티·말차, 커피 대신 찻잔 드는 손님",
+      "tags": [
+        "VOL.21",
+        "12.09"
+      ],
+      "title": "<em>커피</em> 자리에<br><em>차</em>가 앉았어요"
+    },
+    {
+      "accent": "#D9480F",
+      "bg": "#FFB199",
+      "chips": [
+        "2024년 단종 뒤 2년 만",
+        "20~30대가 판매량 40%",
+        "호지 티 라테 한 달 100만 잔"
+      ],
+      "clip": {
+        "date": "26.12.03",
+        "outlet": "연합뉴스",
+        "text": "재출시 2주 만에 20만 잔 팔렸대요",
+        "type": "기사"
+      },
+      "date": "10.31 재출시",
+      "illus": "yogurt",
+      "illus_bg": "#FFE3D3",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M110 140 h170 v150 q0 40 -40 40 h-90 q-40 0 -40 -40z' fill='#F4E3C3' stroke='#16131A' stroke-width='8'/><path d='M280 175 q55 0 55 45 q0 45 -55 45' fill='none' stroke='#16131A' stroke-width='14'/><path d='M280 175 q55 0 55 45 q0 45 -55 45' fill='none' stroke='#F4E3C3' stroke-width='4'/><ellipse cx='195' cy='140' rx='85' ry='20' fill='#C98B4F' stroke='#16131A' stroke-width='8'/><path d='M150 138 q45 -18 90 0' stroke='#FFF3E0' stroke-width='8' fill='none'/><path d='M135 200 v80' stroke='#FFF' stroke-width='10' opacity='.6'/><g transform='translate(300 95) rotate(-30)'><rect x='-12' y='-70' width='24' height='140' rx='10' fill='#A0522D' stroke='#16131A' stroke-width='7'/><path d='M-4 -60 v120' stroke='#6B3418' stroke-width='4'/></g><g transform='translate(95 110)'><path d='M0 -34 l9 22 l24 -6 l-15 19 l15 19 l-24 -6 l-9 22 l-9 -22 l-24 6 l15 -19 l-15 -19 l24 6z' fill='#8B4A2B' stroke='#16131A' stroke-width='6'/><circle r='6' fill='#F4E3C3'/></g><path transform='translate(330 320) scale(0.9)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 스타벅스 코리아",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.koreancenter.or.kr/news/articleView.html?idxno=1448753",
+      "img_url": "https://cdn.koreancenter.or.kr/news/photo/receive/yna/AKR20261203041500030_01_i.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "차이 티 라테 재출시",
+      "note": "커피 브랜드의 화제 메뉴가 티 라테에서 나오고 있어요. 겨울 신메뉴도 홍차·녹차·우롱차를 섞은 티 라테로 넓혔어요.",
+      "q": "2년 만에 돌아온 차이,<br>2주에 20만 잔 팔렸어요",
+      "src": "출처: 연합뉴스(2026.12.03) · 위키트리(2026.12.03)",
+      "stat": {
+        "cap": "10.31 재출시 · 스타벅스 코리아 발표",
+        "label": "재출시 2주 판매량",
+        "value": "20만 잔"
+      },
+      "store": "스타벅스 코리아",
+      "tags": [
+        "01 / 05",
+        "국내 · 카페"
+      ]
+    },
+    {
+      "accent": "#0CA678",
+      "bg": "#A8EFD2",
+      "chips": [
+        "3분기 매출 전년비 +25.1%",
+        "26년 4월 한국 1호점",
+        "10.23 청량리 11호점"
+      ],
+      "clip": {
+        "date": "26.12.07",
+        "outlet": "전자신문",
+        "text": "중국 차 음료 브랜드가 줄줄이 왔대요",
+        "type": "기사"
+      },
+      "date": "11.30 발표",
+      "illus": "yogurt",
+      "illus_bg": "#E3FAF0",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M125 110 h150 l-18 220 q-57 12 -114 0z' fill='#D9A066' stroke='#16131A' stroke-width='8'/><path d='M130 170 q35 -20 70 0 q35 20 70 0 l-3 30 q-34 18 -68 0 q-34 -18 -66 0z' fill='#FFF3E0' stroke='#16131A' stroke-width='6'/><rect x='115' y='92' width='170' height='24' rx='10' fill='#FFF' stroke='#16131A' stroke-width='8'/><path d='M220 92 l25 -70' stroke='#16131A' stroke-width='16'/><path d='M220 92 l25 -70' stroke='#FF8787' stroke-width='6'/><g fill='#3B2414' stroke='#16131A' stroke-width='4'><circle cx='165' cy='300' r='11'/><circle cx='195' cy='310' r='11'/><circle cx='225' cy='298' r='11'/><circle cx='180' cy='280' r='10'/><circle cx='212' cy='278' r='10'/></g><path d='M150 215 v60' stroke='#FFF' stroke-width='9' opacity='.55'/><g transform='translate(85 330) rotate(-25) scale(0.9)'><path d='M0 0 q40 -60 0 -120 q-40 60 0 120z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><path d='M0 -10 v-95' stroke='#2B8A3E' stroke-width='6'/></g><g transform='translate(320 330) rotate(25) scale(0.9)'><path d='M0 0 q40 -60 0 -120 q-40 60 0 120z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><path d='M0 -10 v-95' stroke='#2B8A3E' stroke-width='6'/></g><path transform='translate(80 90) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "3분기 실적·한국 11호점",
+      "note": "진짜 찻잎을 우려 우유를 섞는 중국식 '신차음' 브랜드예요. 커피 상권 한복판에 찻집 간판이 하나둘 늘고 있어요.",
+      "q": "매장 7,702곳 중국 찻집,<br>한국에 11호점 냈어요",
+      "src": "출처: 신랑재경(2026.12.02) · 전자신문(2026.12.07) · MTN(2026.10.24)",
+      "stat": {
+        "cap": "3분기 말 · 회사 실적(신랑재경)",
+        "label": "전 세계 매장 수",
+        "value": "7,702곳"
+      },
+      "store": "중국 · 차지(CHAGEE)",
+      "tags": [
+        "02 / 05",
+        "해외 · 중국"
+      ]
+    },
+    {
+      "accent": "#E67700",
+      "bg": "#FFF0B8",
+      "chips": [
+        "말차 음료 7월 출시",
+        "새 손님 더 젊고 여성 많아",
+        "오후 방문 비중 높아"
+      ],
+      "clip": {
+        "date": "26.10.29",
+        "outlet": "BNN Bloomberg",
+        "text": "말차는 주말에 판매가 정점이래요",
+        "type": "기사"
+      },
+      "date": "10.29 발표",
+      "illus": "icecream",
+      "illus_bg": "#FFF8DB",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M125 90 h150 l-18 240 q-57 12 -114 0z' fill='#E9FAEF' stroke='#16131A' stroke-width='8'/><path d='M133 190 h134 l-11 138 q-56 11 -112 0z' fill='#74B816'/><path d='M136 150 h128 l-3 42 h-122z' fill='#FFFFFF'/><path d='M125 90 h150 l-18 240 q-57 12 -114 0z' fill='none' stroke='#16131A' stroke-width='8'/><g fill='#FFF' stroke='#16131A' stroke-width='5' opacity='.9'><rect x='150' y='205' width='34' height='34' rx='6' transform='rotate(12 167 222)'/><rect x='205' y='225' width='32' height='32' rx='6' transform='rotate(-10 221 241)'/></g><path d='M235 90 l30 -70' stroke='#16131A' stroke-width='16'/><path d='M235 90 l30 -70' stroke='#51CF66' stroke-width='6'/><path d='M148 250 v60' stroke='#FFF' stroke-width='9' opacity='.55'/><g transform='translate(335 330) rotate(25) scale(0.8)'><path d='M0 0 q40 -60 0 -120 q-40 60 0 120z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><path d='M0 -10 v-95' stroke='#2B8A3E' stroke-width='6'/></g><path transform='translate(80 90) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "말차 음료로 젊은 손님 늘어",
+      "note": "말차 손님은 주말에 몰리고 오후에 자주 와요. 아침 커피 손님과 다른 시간대를 차 음료가 채워요.",
+      "q": "커피 손님과 달리,<br>말차 손님은 주말에 몰려요",
+      "src": "출처: BNN Bloomberg·CP(2026.10.29) · CTV News(2026.10.29)",
+      "stat": {
+        "cap": "3분기 증가율 · RBI 실적 발표",
+        "label": "캐나다 콜드음료 판매",
+        "value": "약 5%"
+      },
+      "store": "캐나다 · 팀홀튼",
+      "tags": [
+        "03 / 05",
+        "해외 · 캐나다"
+      ]
+    },
+    {
+      "accent": "#6C63FF",
+      "bg": "#D9CCFF",
+      "chips": [
+        "12.16~25 우메다본점",
+        "17개 브랜드 참여",
+        "케이크·도넛·버터까지 말차"
+      ],
+      "clip": {
+        "date": "26.12.03",
+        "outlet": "한큐한신백화점",
+        "text": "열흘간 말차 스위츠 약 130종 모은대요",
+        "type": "공식 발표"
+      },
+      "date": "12.03 발표",
+      "illus": "cheese",
+      "illus_bg": "#EEE8FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><ellipse cx='200' cy='250' rx='130' ry='95' fill='#8CC63F' stroke='#16131A' stroke-width='8'/><path d='M120 220 q40 -60 110 -55' stroke='#C0EB75' stroke-width='14' fill='none'/><path d='M200 195 q-50 25 -30 85 q30 35 60 0 q20 -60 -30 -85z' fill='#FF6B6B' stroke='#16131A' stroke-width='7' transform='translate(0 -40)'/><path d='M175 150 l25 12 l25 -12 l-10 -18 l-15 8 l-15 -8z' fill='#51CF66' stroke='#16131A' stroke-width='6'/><g fill='#FFE3E3'><circle cx='190' cy='195' r='4'/><circle cx='210' cy='210' r='4'/><circle cx='195' cy='225' r='4'/></g><g transform='translate(80 140) rotate(-30) scale(0.7)'><path d='M0 0 q40 -60 0 -120 q-40 60 0 120z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><path d='M0 -10 v-95' stroke='#2B8A3E' stroke-width='6'/></g><path transform='translate(330 90) scale(1)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/><path transform='translate(70 300) scale(0.7)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "img_credit": "사진 제공: 한큐한신백화점",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.zaikei.co.jp/releases/3747872/",
+      "img_url": "https://prcdn.freetls.fastly.net/release_image/14431/3605/14431-3605-20b59f97a2211245917bbad65371f2a5-822x657.jpg",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "말차 크리스마스 2026",
+      "note": "크리스마스 디저트 행사장을 통째로 말차로 채웠어요. 말차가 계절 한정 맛이 아니라 행사 하나를 끌고 가는 주인공이 됐어요.",
+      "q": "산타 대신 말차,<br>백화점에 130종 모여요",
+      "src": "출처: 한큐한신백화점 보도자료(2026.12.03) · 한신백화점 행사 안내",
+      "stat": {
+        "cap": "12.16~25 · 한큐한신백화점 발표",
+        "label": "말차 스위츠 종류",
+        "value": "130종"
+      },
+      "store": "일본 · 한신백화점",
+      "tags": [
+        "04 / 05",
+        "해외 · 일본"
+      ]
+    },
+    {
+      "accent": "#1C7ED6",
+      "bg": "#B9DCFF",
+      "chips": [
+        "말차 생산 650→800톤",
+        "차밭 7년 새 16.4% 감소",
+        "차 수출 목표 3,500만 달러"
+      ],
+      "clip": {
+        "date": "26.11.25",
+        "outlet": "머니투데이",
+        "text": "말차 전용 가공라인에 100억 원 쓴대요",
+        "type": "기사"
+      },
+      "date": "11.25 발표",
+      "illus": "basket",
+      "illus_bg": "#E3F0FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M95 210 h210 q0 110 -105 110 q-105 0 -105 -110z' fill='#495057' stroke='#16131A' stroke-width='8'/><ellipse cx='200' cy='210' rx='105' ry='24' fill='#74B816' stroke='#16131A' stroke-width='8'/><g fill='#C0EB75'><circle cx='170' cy='206' r='6'/><circle cx='205' cy='214' r='5'/><circle cx='232' cy='203' r='6'/><circle cx='190' cy='200' r='4'/></g><path d='M120 250 q20 40 60 52' stroke='#868E96' stroke-width='9' fill='none'/><g transform='translate(300 120) rotate(25)'><rect x='-12' y='-110' width='24' height='80' rx='8' fill='#E9C46A' stroke='#16131A' stroke-width='7'/><path d='M-20 -30 q-10 60 20 80 q30 -20 20 -80z' fill='#F4E3C3' stroke='#16131A' stroke-width='7'/><path d='M-8 -28 v60 M8 -28 v60' stroke='#C9A86A' stroke-width='4'/></g><g transform='translate(110 190) rotate(-35) scale(0.9)'><path d='M0 0 q40 -60 0 -120 q-40 60 0 120z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><path d='M0 -10 v-95' stroke='#2B8A3E' stroke-width='6'/></g><g transform='translate(150 180) rotate(-10) scale(0.75)'><path d='M0 0 q40 -60 0 -120 q-40 60 0 120z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><path d='M0 -10 v-95' stroke='#2B8A3E' stroke-width='6'/></g><path transform='translate(80 80) scale(0.9)' d='M0 -22 l7 15 l15 7 l-15 7 l-7 15 l-7 -15 l-15 -7 l15 -7z' fill='#FFD43B' stroke='#16131A' stroke-width='7'/></g>",
+      "kind": "product",
+      "name": "제2차 차산업 발전 기본계획",
+      "note": "카페에선 말차가 잘 팔리는데 국내 차밭은 줄고 있어요. 말차 전용 가공라인을 깔아 원료부터 늘리겠다는 계획이에요.",
+      "q": "줄어드는 차밭에<br>정부가 100억 원 걸었어요",
+      "src": "출처: 머니투데이(2026.11.25) · 헤럴드경제(2026.11.25)",
+      "stat": {
+        "cap": "내년부터 2년·2곳 · 농식품부",
+        "label": "말차 가공라인 구축",
+        "value": "100억 원"
+      },
+      "store": "농림축산식품부",
+      "tags": [
+        "05 / 05",
+        "국내 · 정책"
+      ]
+    },
+    {
+      "bars": {
+        "cap": "% · 차지 실적·머니투데이 · 33년·31년은 전망·목표",
+        "max": 100,
+        "prefix": "+",
+        "rows": [
+          [
+            "차지 3분기 매출 (전년비)",
+            25.1,
+            "#FFB199"
+          ],
+          [
+            "韓 녹차 수출 (25년)",
+            45.5,
+            "#A8EFD2"
+          ],
+          [
+            "韓 차 수출 (31년 목표)",
+            68.7,
+            "#FFF0B8"
+          ],
+          [
+            "세계 말차 시장 (33년 전망)",
+            74.5,
+            "#D9CCFF"
+          ]
+        ],
+        "title": "차(茶) 시장, 숫자로 보면"
+      },
+      "bg": "#2B2140",
+      "cta": "요즘 카페에서 커피 대신 차, 시킨 적 있나요?",
+      "kind": "insight",
+      "points": [
+        "국내 차밭 7년 새 16.4% 줄었어요",
+        "말차 생산 650→800톤 늘려요",
+        "팀홀튼 말차 손님은 주말·오후"
+      ],
+      "src": "출처: 신랑재경 · 머니투데이 · 헤럴드경제 · BNN Bloomberg",
+      "tags": [
+        "관찰 노트",
+        "VOL.21"
+      ],
+      "title": "찻잔 인기가<br><em>차밭</em> 투자로 번졌어요"
+    }
+  ]
+}
