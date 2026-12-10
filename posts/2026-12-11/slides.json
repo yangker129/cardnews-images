@@ -1,0 +1,241 @@
+{
+  "issue": "VOL.22 · 2026.12.11",
+  "reel_outro": "여러분 회사라면 어디에 걸까요?",
+  "slides": [
+    {
+      "bg": "#FFD43B",
+      "illus": "basket",
+      "illus_bg": "#FFF7E4",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><g transform='translate(10 10) scale(0.46)'><g transform='rotate(-14 200 220)'><rect x='70' y='150' width='260' height='120' rx='26' fill='#8B5A3C' stroke='#16131A' stroke-width='8'/><path d='M88 160 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t34 0' fill='none' stroke='#5C3A24' stroke-width='8'/><g fill='#FFF3D6' stroke='#16131A' stroke-width='5'><circle cx='120' cy='215' r='14'/><circle cx='175' cy='240' r='11'/><circle cx='230' cy='205' r='13'/><circle cx='285' cy='238' r='10'/><circle cx='150' cy='182' r='9'/></g><path d='M330 176 q-26 10 -14 34 q-22 14 0 40' fill='#FFF7E4' stroke='#16131A' stroke-width='8'/></g><path d='M300 90 l10 -24 l10 24 l24 10 l-24 10 l-10 24 l-10 -24 l-24 -10z' fill='#FFF' stroke='#16131A' stroke-width='5'/></g><g transform='translate(200 10) scale(0.46)'><ellipse cx='150' cy='270' rx='110' ry='50' fill='#F3D9A4' stroke='#16131A' stroke-width='8'/><ellipse cx='150' cy='250' rx='110' ry='50' fill='#FBE8C2' stroke='#16131A' stroke-width='8'/><g fill='#E0B872'><circle cx='110' cy='240' r='7'/><circle cx='150' cy='228' r='6'/><circle cx='190' cy='246' r='7'/><circle cx='130' cy='262' r='6'/><circle cx='175' cy='268' r='6'/><circle cx='88' cy='258' r='5'/><circle cx='212' cy='232' r='5'/></g><path d='M250 110 h100 l-10 220 q-40 10 -80 0z' fill='#FFFFFF' stroke='#16131A' stroke-width='8'/><path d='M256 150 h88 l-8 175 q-36 8 -72 0z' fill='#F1F3F5'/><path d='M250 110 h100 l-10 220 q-40 10 -80 0z' fill='none' stroke='#16131A' stroke-width='8'/><path d='M262 160 q38 14 76 0' stroke='#CED4DA' stroke-width='6' fill='none'/><circle cx='300' cy='96' r='16' fill='#FF6B6B' stroke='#16131A' stroke-width='6'/></g><g transform='translate(110 90) scale(0.46)'><path d='M90 160 h200 l-18 160 q-82 20 -164 0z' fill='#FFFFFF' stroke='#16131A' stroke-width='8'/><path d='M290 190 q60 0 50 50 q-10 44 -60 40' fill='none' stroke='#16131A' stroke-width='10'/><ellipse cx='190' cy='160' rx='100' ry='22' fill='#8B5A3C' stroke='#16131A' stroke-width='8'/><path d='M150 154 q40 -16 80 0' stroke='#D9B38C' stroke-width='7' fill='none'/><path d='M160 70 q-18 24 0 48 M210 60 q-18 24 0 48' stroke='#16131A' stroke-width='7' fill='none' opacity='.35'/><g transform='rotate(30 320 110)'><ellipse cx='320' cy='110' rx='34' ry='48' fill='#6F4E37' stroke='#16131A' stroke-width='8'/><path d='M320 66 q-16 44 0 88' stroke='#3E2A1E' stroke-width='7' fill='none'/></g></g><g transform='translate(20 180) scale(0.46)'><path d='M120 120 q-10 -70 50 -80' fill='none' stroke='#16131A' stroke-width='10'/><path d='M140 170 l-20 -100 q40 -30 60 10z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><circle cx='230' cy='150' r='46' fill='#FF6B6B' stroke='#16131A' stroke-width='8'/><path d='M230 104 q6 -20 20 -24' fill='none' stroke='#16131A' stroke-width='7'/><ellipse cx='290' cy='170' rx='40' ry='30' fill='#FFD43B' stroke='#16131A' stroke-width='8'/><path d='M70 180 h260 l-30 150 h-200z' fill='#FF922B' stroke='#16131A' stroke-width='8'/><path d='M90 220 h220M100 260 h200M112 300 h176M150 180 v150M200 180 v150M250 180 v150' stroke='#D9480F' stroke-width='6' fill='none'/><path d='M70 180 h260 l-30 150 h-200z' fill='none' stroke='#16131A' stroke-width='8'/><rect x='56' y='168' width='288' height='24' rx='10' fill='#FFA94D' stroke='#16131A' stroke-width='8'/></g><g transform='translate(200 180) scale(0.46)'><path d='M70 220 q0 -110 120 -110 q120 0 140 90 q16 90 -110 120 q-150 20 -150 -100z' fill='#FFA8A8' stroke='#16131A' stroke-width='8'/><path d='M100 220 q4 -76 92 -80 q92 0 108 66 q10 66 -88 86 q-116 12 -112 -72z' fill='#FF8787' stroke='#FFE3E3' stroke-width='10'/><circle cx='200' cy='210' r='24' fill='#FFF3D6' stroke='#16131A' stroke-width='6'/><path d='M300 60 v50 l30 60 h-80 l30 -60 v-50z' fill='#DDF4FF' stroke='#16131A' stroke-width='6'/><path d='M262 150 l-12 20 h80 l-12 -20z' fill='#69DB7C'/><path d='M290 60 h40' stroke='#16131A' stroke-width='6'/></g></g>",
+      "kicker": "12월 2주 · F&B 산업 레이더",
+      "kind": "cover",
+      "list": [
+        "허쉬, 단백질바 3.7조",
+        "英 프리미어, 호주 인수",
+        "마트 식품 -13.1%",
+        "디카페인 +11.1%",
+        "배양 돼지고기 안전시험"
+      ],
+      "sub": "덜 사는 곳에서 더 사는 곳으로, 업계가 움직여요",
+      "tags": [
+        "VOL.22",
+        "12.11"
+      ],
+      "title": "<em>장바구니</em>가 옮기면<br><em>돈</em>도 따라가요"
+    },
+    {
+      "accent": "#D9480F",
+      "bg": "#FFB199",
+      "chips": [
+        "빌트 매출 약 6,600억 원",
+        "북미 초콜릿·사탕 물량 -7%",
+        "인수 마무리 2027년 1분기"
+      ],
+      "clip": {
+        "date": "26.12.03",
+        "outlet": "AP",
+        "text": "건강 간식 찾는 손님 따라 샀대요",
+        "type": "기사"
+      },
+      "date": "12.03 발표",
+      "illus": "nuts",
+      "illus_bg": "#FFE3D3",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><g transform='rotate(-14 200 220)'><rect x='70' y='150' width='260' height='120' rx='26' fill='#8B5A3C' stroke='#16131A' stroke-width='8'/><path d='M88 160 q20 -14 40 0 t40 0 t40 0 t40 0 t40 0 t34 0' fill='none' stroke='#5C3A24' stroke-width='8'/><g fill='#FFF3D6' stroke='#16131A' stroke-width='5'><circle cx='120' cy='215' r='14'/><circle cx='175' cy='240' r='11'/><circle cx='230' cy='205' r='13'/><circle cx='285' cy='238' r='10'/><circle cx='150' cy='182' r='9'/></g><path d='M330 176 q-26 10 -14 34 q-22 14 0 40' fill='#FFE3D3' stroke='#16131A' stroke-width='8'/></g><path d='M300 90 l10 -24 l10 24 l24 10 l-24 10 l-10 24 l-10 -24 l-24 -10z' fill='#FFF' stroke='#16131A' stroke-width='5'/></g>",
+      "img_credit": "사진 제공: Built",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.nutritioninsight.com/news/hershey-to-acquire-built-brands-protein-snacks.html",
+      "img_url": "https://resource-cns.cnsmedia.com/admin/editor/fee31112-6b55-45d0-b954-a18102a9a520Built%20protein%20puffs.webp",
+      "img_zoom": 1,
+      "kind": "product",
+      "name": "단백질바 '빌트' 인수",
+      "note": "매출 대부분이 초콜릿·사탕인 허쉬가 단백질 최대 17g 바를 파는 빌트를 사요. 상반기 북미 초콜릿·사탕 물량이 7% 줄었고, 단백질 간식을 찾는 손님은 늘었대요.",
+      "q": "초콜릿 회사가<br>단백질바에 3.7조 썼어요",
+      "src": "출처: Food Business News(2026.12.03·09) · AP(2026.12.03) · Just Food(2026.12.03)",
+      "stat": {
+        "cap": "현금 28억 달러 · AP·저스트푸드",
+        "label": "빌트 인수 금액",
+        "value": "3.7조 원"
+      },
+      "store": "미국 · 허쉬",
+      "tags": [
+        "01 / 05",
+        "미국 · 인수합병"
+      ]
+    },
+    {
+      "accent": "#0CA678",
+      "bg": "#A8EFD2",
+      "chips": [
+        "약 1,440억(£8,400만)",
+        "쌀과자·케피어·오트·그래놀라",
+        "연매출 약 960억 원"
+      ],
+      "clip": {
+        "date": "26.12.07",
+        "outlet": "FoodNavigator",
+        "text": "건강식과 호주 사업을 함께 키운대요",
+        "type": "기사"
+      },
+      "date": "12.07 발표",
+      "illus": "yogurt",
+      "illus_bg": "#E3FAF0",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><ellipse cx='150' cy='270' rx='110' ry='50' fill='#F3D9A4' stroke='#16131A' stroke-width='8'/><ellipse cx='150' cy='250' rx='110' ry='50' fill='#FBE8C2' stroke='#16131A' stroke-width='8'/><g fill='#E0B872'><circle cx='110' cy='240' r='7'/><circle cx='150' cy='228' r='6'/><circle cx='190' cy='246' r='7'/><circle cx='130' cy='262' r='6'/><circle cx='175' cy='268' r='6'/><circle cx='88' cy='258' r='5'/><circle cx='212' cy='232' r='5'/></g><path d='M250 110 h100 l-10 220 q-40 10 -80 0z' fill='#FFFFFF' stroke='#16131A' stroke-width='8'/><path d='M256 150 h88 l-8 175 q-36 8 -72 0z' fill='#F1F3F5'/><path d='M250 110 h100 l-10 220 q-40 10 -80 0z' fill='none' stroke='#16131A' stroke-width='8'/><path d='M262 160 q38 14 76 0' stroke='#CED4DA' stroke-width='6' fill='none'/><circle cx='300' cy='96' r='16' fill='#FF6B6B' stroke='#16131A' stroke-width='6'/></g>",
+      "kind": "product",
+      "name": "호주 오픈웨이 인수",
+      "note": "미스터 키플링 케이크로 알려진 영국 식품사가 호주 건강식품 브랜드 '테이블 오브 플렌티'·'레드 트랙터'를 가져와요. 최근 5년 두 자릿수로 컸던 회사래요.",
+      "q": "인수 한 번에<br>해외 사업 2배로 키워요",
+      "src": "출처: FoodNavigator(2026.12.07) · Food Business News(2026.12.08)",
+      "stat": {
+        "cap": "인수 후 · FoodNavigator",
+        "label": "해외 사업 규모",
+        "value": "2배"
+      },
+      "store": "영국 · 프리미어푸즈",
+      "tags": [
+        "02 / 05",
+        "영국·호주 · 인수합병"
+      ]
+    },
+    {
+      "accent": "#E67700",
+      "bg": "#FFF0B8",
+      "chips": [
+        "온라인 식품 +17.2%",
+        "온라인 매출 중 식품 31.2%",
+        "추석이 9월로 당겨진 영향도"
+      ],
+      "clip": {
+        "date": "26.12.01",
+        "outlet": "메트로신문",
+        "text": "장은 온라인, 급한 건 편의점에서 산대요",
+        "type": "기사"
+      },
+      "date": "11.29 보도",
+      "illus": "basket",
+      "illus_bg": "#FFF8DB",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M120 120 q-10 -70 50 -80' fill='none' stroke='#16131A' stroke-width='10'/><path d='M140 170 l-20 -100 q40 -30 60 10z' fill='#69DB7C' stroke='#16131A' stroke-width='8'/><circle cx='230' cy='150' r='46' fill='#FF6B6B' stroke='#16131A' stroke-width='8'/><path d='M230 104 q6 -20 20 -24' fill='none' stroke='#16131A' stroke-width='7'/><ellipse cx='290' cy='170' rx='40' ry='30' fill='#FFD43B' stroke='#16131A' stroke-width='8'/><path d='M70 180 h260 l-30 150 h-200z' fill='#FF922B' stroke='#16131A' stroke-width='8'/><path d='M90 220 h220M100 260 h200M112 300 h176M150 180 v150M200 180 v150M250 180 v150' stroke='#D9480F' stroke-width='6' fill='none'/><path d='M70 180 h260 l-30 150 h-200z' fill='none' stroke='#16131A' stroke-width='8'/><rect x='56' y='168' width='288' height='24' rx='10' fill='#FFA94D' stroke='#16131A' stroke-width='8'/></g>",
+      "kind": "product",
+      "name": "10월 대형마트 식품 매출 감소",
+      "note": "온라인에선 식품이 가장 큰 상품군이 됐어요. 전체 유통 매출 중 대형마트 비중은 10월 7.7%까지 내려왔고, 마트들은 초저가 PB·빠른 배송으로 맞서요.",
+      "q": "마트 장바구니 줄고<br>온라인 식품은 +17%",
+      "src": "출처: 산업통상부 10월 유통업체 매출 동향 · 연합뉴스(2026.11.29) · 메트로신문(2026.12.01)",
+      "stat": {
+        "cap": "10월·전년 대비 · 산업통상부",
+        "label": "대형마트 식품 매출",
+        "value": "-13.1%"
+      },
+      "store": "국내 · 대형마트",
+      "tags": [
+        "03 / 05",
+        "국내 · 유통 채널"
+      ]
+    },
+    {
+      "accent": "#6C63FF",
+      "bg": "#D9CCFF",
+      "chips": [
+        "전체 원두 수입액 -10.3%",
+        "디카페인 비중 5.4%→8.6%",
+        "커피 구매 건수 -5.3%"
+      ],
+      "clip": {
+        "date": "26.12.10",
+        "outlet": "파이낸셜뉴스",
+        "text": "원두 수입이 3년 만에 꺾였대요",
+        "type": "기사"
+      },
+      "date": "12.10 보도",
+      "illus": "cheese",
+      "illus_bg": "#EEE8FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M90 160 h200 l-18 160 q-82 20 -164 0z' fill='#FFFFFF' stroke='#16131A' stroke-width='8'/><path d='M290 190 q60 0 50 50 q-10 44 -60 40' fill='none' stroke='#16131A' stroke-width='10'/><ellipse cx='190' cy='160' rx='100' ry='22' fill='#8B5A3C' stroke='#16131A' stroke-width='8'/><path d='M150 154 q40 -16 80 0' stroke='#D9B38C' stroke-width='7' fill='none'/><path d='M160 70 q-18 24 0 48 M210 60 q-18 24 0 48' stroke='#16131A' stroke-width='7' fill='none' opacity='.35'/><g transform='rotate(30 320 110)'><ellipse cx='320' cy='110' rx='34' ry='48' fill='#6F4E37' stroke='#16131A' stroke-width='8'/><path d='M320 66 q-16 44 0 88' stroke='#3E2A1E' stroke-width='7' fill='none'/></g></g>",
+      "kind": "product",
+      "name": "디카페인만 수입 늘어",
+      "note": "1~10월 원두 수입액은 약 1조 7,280억 원(13억 785만 달러)으로 줄었고, 수입 중량은 코로나 이후 가장 적었어요. 그 사이 디카페인 비중은 4년 새 5.4%→8.6%로 올랐대요.",
+      "q": "커피 수입은 줄었는데<br>디카페인은 11% 늘었어요",
+      "src": "출처: 파이낸셜뉴스(2026.12.10) · 한국무역협회 · 엠브레인",
+      "stat": {
+        "cap": "1~10월·전년 대비 · 한국무역협회",
+        "label": "디카페인 원두 수입액",
+        "value": "+11.1%"
+      },
+      "store": "국내 · 원두 수입",
+      "tags": [
+        "04 / 05",
+        "국내 · 원재료 수입"
+      ]
+    },
+    {
+      "accent": "#1C7ED6",
+      "bg": "#B9DCFF",
+      "chips": [
+        "배양액 1,000L 시험 생산",
+        "10만L급 대량생산 공정 설계",
+        "판매 허가는 아직이에요"
+      ],
+      "clip": {
+        "date": "26.12.04",
+        "outlet": "한국경제",
+        "text": "민간 투자도 80억 원 넘게 들어왔대요",
+        "type": "기사"
+      },
+      "date": "12.04 발표",
+      "illus": "burger",
+      "illus_bg": "#E3F0FF",
+      "illus_svg": "<g stroke-linejoin='round' stroke-linecap='round'><ellipse cx='200' cy='352' rx='150' ry='16' fill='#16131A' opacity='.18'/><path d='M70 220 q0 -110 120 -110 q120 0 140 90 q16 90 -110 120 q-150 20 -150 -100z' fill='#FFA8A8' stroke='#16131A' stroke-width='8'/><path d='M100 220 q4 -76 92 -80 q92 0 108 66 q10 66 -88 86 q-116 12 -112 -72z' fill='#FF8787' stroke='#FFE3E3' stroke-width='10'/><circle cx='200' cy='210' r='24' fill='#FFF3D6' stroke='#16131A' stroke-width='6'/><path d='M300 60 v50 l30 60 h-80 l30 -60 v-50z' fill='#DDF4FF' stroke='#16131A' stroke-width='6'/><path d='M262 150 l-12 20 h80 l-12 -20z' fill='#69DB7C'/><path d='M290 60 h40' stroke='#16131A' stroke-width='6'/></g>",
+      "kind": "product",
+      "name": "배양 돼지고기 안전시험 완료",
+      "note": "서울대·대상·롯데정밀화학·스페이스에프가 함께한 국가 과제예요. 비임상 안전시험을 마쳤지만 판매 승인은 아니고, 대량생산과 값 낮추기가 다음 숙제래요.",
+      "q": "도축 없이 키운 돼지고기,<br>안전시험까지 마쳤어요",
+      "src": "출처: 한국경제(2026.12.04) · 잡포스트(2026.12.04)",
+      "stat": {
+        "cap": "2020년부터 7년 · 산업통상부",
+        "label": "정부 R&D 투입",
+        "value": "200억 원"
+      },
+      "store": "산업통상부 · 스페이스에프",
+      "tags": [
+        "05 / 05",
+        "국내 · 푸드테크"
+      ]
+    },
+    {
+      "bars": {
+        "cap": "% · 전년 대비 · 산업통상부·FBN·무역협회",
+        "max": 20,
+        "prefix": "+",
+        "rows": [
+          [
+            "온라인 식품 매출(10월)",
+            17.2,
+            "#FFF0B8"
+          ],
+          [
+            "빌트 올해 매출(예상)",
+            17,
+            "#FFB199"
+          ],
+          [
+            "디카페인 원두 수입(1~10월)",
+            11.1,
+            "#D9CCFF"
+          ]
+        ],
+        "title": "이번 회차 늘어난 숫자"
+      },
+      "bg": "#2B2140",
+      "cta": "여러분 회사는 어디로 옮겨 가고 있나요?",
+      "kind": "insight",
+      "points": [
+        "줄어든 곳: 초콜릿·대형마트·원두",
+        "늘어난 곳: 단백질·온라인·디카페인",
+        "업계는 인수·투자로 먼저 옮겨 가요"
+      ],
+      "src": "출처: AP·FBN(2026.12.03) · 산업통상부 · 파이낸셜뉴스(2026.12.10)",
+      "tags": [
+        "관찰 노트",
+        "VOL.22"
+      ],
+      "title": "덜 사는 곳에서<br><em>더 사는 곳</em>으로 돈이 가요"
+    }
+  ]
+}
