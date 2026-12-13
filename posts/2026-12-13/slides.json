@@ -5,11 +5,11 @@
   "slides": [
     {
       "h": "미국인 배달 10건 중<br>1건은 <em>이것만</em> 샀어요",
-      "img_credit": "사진 제공: Grubhub",
+      "img_credit": "참고 사진 · Unsplash / An Shved",
       "img_pos": "50% 50%",
-      "img_referer": "https://www.nrn.com/restaurant-insights/grubhub-dubs-2026-the-year-of-treatonomics-",
-      "img_url": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/bltb96b7c8cdd83edd6/6b1ae9ccf87446574f71ef89/9424451-Hero-Image-Gallery-FINAL.jpg",
-      "img_zoom": 1.05,
+      "img_referer": "https://unsplash.com/photos/stack-of-chocolate-chip-cookies-brpmHoTsp8s",
+      "img_url": "https://images.unsplash.com/photo-1795782385231-7cd3d8fbae0e?fm=jpg&q=80&w=2000&auto=format&fit=crop",
+      "img_zoom": 1,
       "kicker": "한국 vs 해외 · VOL.23",
       "layout": "cover",
       "src": "",
@@ -32,11 +32,11 @@
         ]
       ],
       "h": "끼니 대신<br>디저트만 시켰어요",
-      "img_credit": "사진 제공: Grubhub",
+      "img_credit": "참고 사진 · Unsplash / An Shved",
       "img_pos": "50% 50%",
-      "img_referer": "https://www.nrn.com/restaurant-insights/grubhub-dubs-2026-the-year-of-treatonomics-",
-      "img_url": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/bltb96b7c8cdd83edd6/6b1ae9ccf87446574f71ef89/9424451-Hero-Image-Gallery-FINAL.jpg",
-      "img_zoom": 1.4,
+      "img_referer": "https://unsplash.com/photos/stack-of-chocolate-chip-cookies-brpmHoTsp8s",
+      "img_url": "https://images.unsplash.com/photo-1795782385231-7cd3d8fbae0e?fm=jpg&q=80&w=2000&auto=format&fit=crop",
+      "img_zoom": 1.3,
       "kicker": "무슨 일",
       "layout": "facts",
       "src": "출처: Nation's Restaurant News(2026.12.10) · MediaPost(2026.12.09)"
