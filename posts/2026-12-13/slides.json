@@ -1,0 +1,106 @@
+{
+  "format": "v4",
+  "issue": "VOL.23 · 2026.12.13",
+  "reel_outro": "여러분의 작은 사치는 뭐예요?",
+  "slides": [
+    {
+      "h": "미국인 배달 10건 중<br>1건은 <em>이것만</em> 샀어요",
+      "img_credit": "사진 제공: Grubhub",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.nrn.com/restaurant-insights/grubhub-dubs-2026-the-year-of-treatonomics-",
+      "img_url": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/bltb96b7c8cdd83edd6/6b1ae9ccf87446574f71ef89/9424451-Hero-Image-Gallery-FINAL.jpg",
+      "img_zoom": 1.05,
+      "kicker": "한국 vs 해외 · VOL.23",
+      "layout": "cover",
+      "src": "",
+      "sub": "밥 대신 시킨 그것, 한국도 비슷해요",
+      "swipe": "넘겨서 정답 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "약 10%",
+          "디저트만 담긴 주문"
+        ],
+        [
+          "250만 건",
+          "쿠키 주문 · 11초에 1번"
+        ],
+        [
+          "1~10월",
+          "미국 그럽허브 주문"
+        ]
+      ],
+      "h": "끼니 대신<br>디저트만 시켰어요",
+      "img_credit": "사진 제공: Grubhub",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.nrn.com/restaurant-insights/grubhub-dubs-2026-the-year-of-treatonomics-",
+      "img_url": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/bltb96b7c8cdd83edd6/6b1ae9ccf87446574f71ef89/9424451-Hero-Image-Gallery-FINAL.jpg",
+      "img_zoom": 1.4,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: Nation's Restaurant News(2026.12.10) · MediaPost(2026.12.09)"
+    },
+    {
+      "bg": "#FFD43B",
+      "fg": "#141216",
+      "h": "30달러 외식 대신<br>5달러 쿠키 하나",
+      "kicker": "왜 ① 작은 사치",
+      "layout": "number",
+      "ncap": "컵케이크 주문 · 전년 대비",
+      "num": "+14",
+      "src": "출처: Nation's Restaurant News(2026.12.10)",
+      "sub": "지갑을 지키는 손님이 큰 외식 대신 작은 간식으로 기분을 낸다는 분석이에요. 티라미수도 +12%.",
+      "unit": "%"
+    },
+    {
+      "bg": "#141216",
+      "fg": "#FFFFFF",
+      "h": "커피 한 잔도<br>'디저트'가 됐어요",
+      "kicker": "왜 ② 음료",
+      "layout": "number",
+      "ncap": "코코넛 아이스커피 주문 · 전년 대비",
+      "num": "+559",
+      "src": "출처: MediaPost(2026.12.09) · Nation's Restaurant News(2026.12.10)",
+      "sub": "피스타치오 아이스커피 +168%, 바나나 말차 +489%. 음료만 담긴 주문도 180만 건이 넘어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#FF4D2E",
+      "fg": "#FFFFFF",
+      "h": "한국은 두쫀쿠 옆에<br>아메리카노 한 잔",
+      "kicker": "한국은?",
+      "layout": "number",
+      "ncap": "배민 아메리카노 주문 · 1~5월 전년 대비",
+      "num": "+60",
+      "src": "출처: 배민외식업트렌드 상반기(2026.07) · 지디넷코리아(2026.07.19)",
+      "sub": "두바이쫀득쿠키 주문의 12.7%에 아메리카노가 함께 담겼어요. 아메리카노 짝꿍 1위는 소금빵이에요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#A8EFD2",
+      "fg": "#141216",
+      "h": "단백질도 이제<br>'커피 한 잔'으로 시켜요",
+      "kicker": "다음 관전 포인트",
+      "layout": "number",
+      "ncap": "미국 프로틴 커피 주문 · 전년 대비",
+      "num": "14",
+      "src": "출처: MediaPost(2026.12.09) · 그럽허브 2026 트렌드 리포트",
+      "sub": "5분에 한 잔꼴로 배달됐대요. 달콤한 간식과 건강 음료가 나란히 크고 있어요.",
+      "unit": "배"
+    },
+    {
+      "cta": "여러분의 '작은 사치' 메뉴는 뭐예요?",
+      "h": "끼니는 줄여도<br><em>작은 사치</em>는 못 참아요",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "미국 배달 10건 중 1건은 디저트만",
+        "커피·음료가 디저트 자리를 꿰차요",
+        "한국도 디저트 옆엔 아메리카노"
+      ],
+      "save": "저장해두고 다음 디저트 유행과 비교해 보세요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
