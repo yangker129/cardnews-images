@@ -1,4 +1,4 @@
-"""@drop.the.food 캐러셀 렌더러 v3 (컬러 팝 + 인포그래픽)
+"""@drop.the.food 캐러셀 렌더러 v3 (컬러 팝 + 인포그래픽) · 렌더러 v4 지원 (slides.json에 "format": "v4"면 render_v4.py로 넘겨요)
 v3: 가격이 없는 아이템(산업 뉴스·트렌드)도 그릴 수 있어요.
   - product 장에 "stat": {"value": "+79.8%", "label": "겨울 딸기 샌드 매출", "cap": "CU · 전년 대비"} 를 주면
     가격 지도 자리에 '핵심 숫자' 상자가 나와요. stat이 없고 price_items가 있으면 예전처럼 가격 지도가 나와요.
@@ -351,6 +351,10 @@ KINDS = {"cover": cover, "product": product, "insight": insight}
 def main(spec_path):
     spec_path = Path(spec_path)
     spec = json.loads(spec_path.read_text())
+    if spec.get("format") == "v4":
+        sys.path.insert(0, str(Path(__file__).parent))
+        import render_v4
+        return render_v4.main(spec_path)
     out = spec_path.parent
     slides = spec["slides"]
     with sync_playwright() as p:

@@ -98,12 +98,16 @@ def build(folder):
     frames, durs = [], []
     for i, s in enumerate(slides, 1):
         card = Image.open(folder / f"slide_{i:02d}.png").convert("RGB")
-        bg = hex2rgb(s.get("bg", "#FFD43B"))
-        if s["kind"] == "insight":
+        kind = s.get("kind") or {"cover": "cover", "summary": "insight"}.get(s.get("layout"), "story")
+        bg = hex2rgb(s.get("bg", "#FFD43B")) if s.get("kind") else (255, 212, 59)
+        if kind == "insight":
             bg = (255, 212, 59)
-        if s["kind"] == "cover":
+        if kind == "story":  # v4 본문 장
+            bg = (245, 241, 234)  # 글자(INK)가 잘 보이게 종이색 배경
+            top, bottom, dur = f"{i-1:02d}  {strip_tags(s.get('kicker', ''))}", "전체 내용은 게시물에서 →", 2.6
+        elif kind == "cover":
             top, bottom, dur = "이번 회차 질문 ↓", "끝까지 보면 답이 보여요", 3.2
-        elif s["kind"] == "product":
+        elif kind == "product":
             top = f"{i-1:02d}  {s.get('store','')}" + (f" · {s.get('price_tag') or s.get('stat',{}).get('value','')}" if (s.get('price_tag') or s.get('stat')) else "")
             bottom, dur = "전체 내용은 게시물에서 →", 2.3
         else:
