@@ -8,7 +8,8 @@ slides.json 최상위에 "format": "v4"가 있으면 render.py가 이 파일로 
   number  : 단색 배경 + 아주 큰 숫자(num, unit, ncap) + 헤드라인 + 설명(sub)
   summary : 밝은 종이색 배경 + 정리 3줄(points) + 댓글 질문(cta) + 저장 유도(save)
 공통 키: kicker, h(<br>, <em> 사용), sub, src, swipe, bg, fg
-사진 키: img_url, img_credit("사진 제공: 회사"), img_referer, img_pos("50% 50%"), img_zoom(1~2)
+사진 키: img_url, img_credit("사진 제공: 회사" 또는 "참고 사진 · Unsplash / 작가"), img_referer, img_pos("50% 50%"), img_zoom(1~2)
+일러스트 키(사진이 없을 때 cover·photo·facts에 크게 그려요): illus_svg(viewBox 0 0 400 400 도형), illus_bg, illus_label
 usage: python3 render_v4.py <회차폴더>/slides.json -> slide_XX.png (1080x1350)
 """
 import json, sys, html, base64
@@ -41,6 +42,13 @@ body{font-family:'Noto Sans CJK KR',sans-serif;-webkit-font-smoothing:antialiase
 /* 사진 없는 표지·사진 장 */
 .noimg .txt{bottom:150px}
 .noimg .deco{position:absolute;left:30px;top:120px;font-weight:900;font-size:560px;line-height:1;letter-spacing:-.08em;color:var(--fg);opacity:.07}
+/* 일러스트 */
+.illus{position:absolute;left:0;right:0;top:0;height:820px;display:flex;align-items:center;justify-content:center;background:var(--ibg)}
+.illus svg{width:640px;height:640px;margin-top:60px}
+.illus:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 62%,var(--bg))}
+.ilabel{position:absolute;right:56px;top:116px;font-size:18px;background:rgba(0,0,0,.55);color:#fff;padding:4px 12px;border-radius:6px;z-index:5}
+.illusmode.cover .txt,.illusmode.photo .txt{bottom:120px}
+.facts.illusmode .illus{height:640px}.facts.illusmode .illus svg{width:500px;height:500px;margin-top:40px}
 /* facts */
 .facts .pic{position:absolute;left:0;right:0;top:0;height:640px;overflow:hidden}
 .facts .pic:after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(0,0,0,0) 30%,rgba(0,0,0,0) 70%,var(--bg))}
@@ -91,6 +99,13 @@ def img_tag(path, pos="50% 50%", zoom=1):
             f'style="object-position:{pos};transform:scale({zoom});transform-origin:{pos}">')
 
 
+def illus_html(s):
+    lab = s.get("illus_label", "일러스트 · 이해를 돕기 위한 연출")
+    return (f'<div class="illus" style="--ibg:{s.get("illus_bg", "#FFF0B8")}">'
+            f'<svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">{s["illus_svg"]}</svg></div>'
+            f'<div class="ilabel">{esc(lab)}</div>')
+
+
 def slide_html(s, i, n):
     k = s.get("layout", "photo")
     bg, fg, em = DEFAULTS.get(k, DEFAULTS["photo"])
@@ -105,6 +120,8 @@ def slide_html(s, i, n):
         if has_img:
             body = (f'<div class="bgimg">{img_tag(s["img"], pos, zoom)}</div><div class="shade"></div>{cred}')
             bg, fg = "#141216", "#FFFFFF"
+        elif s.get("illus_svg"):
+            cls.append("illusmode"); body = illus_html(s)
         else:
             cls.append("noimg")
             body = f'<div class="deco">{esc(s.get("deco", "“"))}</div>'
@@ -113,6 +130,8 @@ def slide_html(s, i, n):
         rows = "".join(f'<div><b>{esc(a)}</b><span>{esc(b)}</span></div>' for a, b in s.get("facts", []))
         if has_img:
             body = f'<div class="pic">{img_tag(s["img"], pos, zoom)}</div>{cred}'
+        elif s.get("illus_svg"):
+            cls.append("illusmode"); body = illus_html(s)
         else:
             cls.append("noimg"); body = ""
         body += f'<div class="txt">{kick}<div class="h">{esc(s["h"])}</div><div class="list">{rows}</div></div>'
