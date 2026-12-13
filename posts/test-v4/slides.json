@@ -1,0 +1,106 @@
+{
+  "format": "v4",
+  "issue": "VOL.22 · 2026.12.11",
+  "reel_outro": "여러분이라면 3.7조로 뭘 살까요?",
+  "slides": [
+    {
+      "h": "초콜릿 회사 허쉬가<br><em>3.7조</em> 주고 산 것",
+      "img_credit": "사진 제공: Built",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.nutritioninsight.com/news/hershey-to-acquire-built-brands-protein-snacks.html",
+      "img_url": "https://resource-cns.cnsmedia.com/admin/editor/fee31112-6b55-45d0-b954-a18102a9a520Built%20protein%20puffs.webp",
+      "img_zoom": 1.15,
+      "kicker": "F&B 산업 레이더 · VOL.22",
+      "layout": "cover",
+      "src": "",
+      "sub": "매출 81%가 초콜릿·사탕인 회사의 선택이에요",
+      "swipe": "넘겨서 이유 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "3.7조 원",
+          "현금 28억 달러"
+        ],
+        [
+          "2018년",
+          "미국 유타에서 창업"
+        ],
+        [
+          "2027년 1분기",
+          "인수 마무리 예정"
+        ]
+      ],
+      "h": "단백질바 '빌트'를<br>통째로 샀어요",
+      "img_credit": "사진 제공: Built",
+      "img_pos": "40% 45%",
+      "img_referer": "https://www.nutritioninsight.com/news/hershey-to-acquire-built-brands-protein-snacks.html",
+      "img_url": "https://resource-cns.cnsmedia.com/admin/editor/fee31112-6b55-45d0-b954-a18102a9a520Built%20protein%20puffs.webp",
+      "img_zoom": 1.5,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: AP·Food Business News(2026.12.03) · 환율 2026.12.10 기준"
+    },
+    {
+      "bg": "#FF4D2E",
+      "fg": "#FFFFFF",
+      "h": "북미 초콜릿·사탕,<br>덜 팔렸어요",
+      "kicker": "왜 ① 초콜릿",
+      "layout": "number",
+      "ncap": "북미 초콜릿·사탕 물량 · 올해 상반기",
+      "num": "-7",
+      "src": "출처: AP(2026.12.03)",
+      "sub": "코코아값 탓에 가격이 13% 오르는 사이, 손님이 사는 양은 줄었어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#FFD43B",
+      "fg": "#141216",
+      "h": "빌트는 올해도<br>매출이 쑥 늘어요",
+      "kicker": "왜 ② 단백질",
+      "layout": "number",
+      "ncap": "빌트 올해 예상 매출 · 전년 대비",
+      "num": "+17",
+      "src": "출처: Food Business News(2026.12.03)",
+      "sub": "올해 예상 매출 약 6,600억 원(5억 달러). 미국 단백질바 2위 브랜드예요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#141216",
+      "fg": "#FFFFFF",
+      "h": "허쉬 브랜드 가치 절반이<br>'GLP-1 영향권'",
+      "kicker": "판이 바뀌는 중",
+      "layout": "number",
+      "ncap": "허쉬 브랜드 가치 중 GLP-1 노출 비중",
+      "num": "50",
+      "src": "출처: Brand Finance Food & Drink 2026(2026.08)",
+      "sub": "비만 치료제로 덜 먹는 사람이 늘면서, 초콜릿·짠 과자가 가장 흔들릴 분야로 꼽혔어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#A8EFD2",
+      "fg": "#141216",
+      "h": "빌트를 사 본 집은<br>아직 100곳 중 6곳",
+      "kicker": "남은 기회",
+      "layout": "number",
+      "ncap": "빌트를 사 본 미국 가구 비율",
+      "num": "6",
+      "src": "출처: Food Business News(2026.12.09) · 미국 가구 침투율",
+      "sub": "단백질 간식 전체로는 47%예요. 허쉬는 편의점·대형 유통망으로 이 틈을 노려요.",
+      "unit": "%"
+    },
+    {
+      "cta": "여러분이 허쉬라면, 3.7조로 뭘 사겠어요?",
+      "h": "초콜릿 회사가<br><em>단백질</em>을 사는 이유",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "초콜릿은 덜 팔리고, 단백질 간식은 커져요",
+        "덜 먹는 시대에 브랜드 가치도 흔들려요",
+        "키우는 대신 이미 큰 브랜드를 샀어요"
+      ],
+      "save": "저장해두고 다음 인수 소식과 비교해 보세요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
