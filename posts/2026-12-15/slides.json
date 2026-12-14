@@ -1,0 +1,106 @@
+{
+  "format": "v4",
+  "issue": "VOL.25 · 2026.12.15",
+  "reel_outro": "회사 간식 1순위는 뭐예요?",
+  "slides": [
+    {
+      "h": "도미노피자가<br><em>회사 점심</em>을 노려요",
+      "img_credit": "사진 제공: Domino's",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.nrn.com/quick-service/domino-s-partners-with-ezcater-to-grab-a-larger-slice-of-workplace-catering-orders",
+      "img_url": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/blt887a621857bee65b/6b186cf90f7225ad52226616/specialty-pizzas.jpg",
+      "img_zoom": 1,
+      "kicker": "브랜드 전략 · VOL.25",
+      "layout": "cover",
+      "src": "",
+      "sub": "미국 매장 4,000곳이 한꺼번에 움직인 이유",
+      "swipe": "넘겨서 이유 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "4,000곳+",
+          "이지케이터에 한꺼번에 입점"
+        ],
+        [
+          "25명분",
+          "시범 때 주문 1건 평균"
+        ],
+        [
+          "+2,000곳",
+          "2027년 추가 입점 예정"
+        ]
+      ],
+      "h": "회사 단체주문 앱에<br>매장 4,000곳 입점",
+      "img_credit": "사진 제공: Domino's",
+      "img_pos": "40% 50%",
+      "img_referer": "https://www.nrn.com/quick-service/domino-s-partners-with-ezcater-to-grab-a-larger-slice-of-workplace-catering-orders",
+      "img_url": "https://eu-images.contentstack.com/v3/assets/bltea7aee2fca050a19/blt887a621857bee65b/6b186cf90f7225ad52226616/specialty-pizzas.jpg",
+      "img_zoom": 1.5,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: Restaurant Dive · NRN · ezCater 보도자료(2026.12.08)"
+    },
+    {
+      "bg": "#A8EFD2",
+      "fg": "#141216",
+      "h": "주문은 늘었는데<br>매출은 제자리예요",
+      "kicker": "왜 ① 주문은 느는데",
+      "layout": "number",
+      "ncap": "3분기 미국 기존점 매출 · 작년엔 +5.2%",
+      "num": "+0.3",
+      "src": "출처: NRN · RTTNews(2026.10.13)",
+      "sub": "배달·포장 주문 수는 늘었지만, 1건당 금액과 담는 개수가 줄었다고 회사가 밝혔어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#141216",
+      "fg": "#FFFFFF",
+      "h": "회사 주문은<br>한 번에 커요",
+      "kicker": "왜 ② 한 번에 크게",
+      "layout": "number",
+      "ncap": "이지케이터 평균 주문 금액 · 약 53만 원",
+      "num": "400",
+      "src": "출처: NRN(2026.10.06·12.08) · 환율 2026.12.14 기준",
+      "sub": "도미노 시범 매장 1,300곳에선 주문 1건이 평균 25명을 먹였어요. 줄어든 객단가를 메울 카드예요.",
+      "unit": "달러+"
+    },
+    {
+      "bg": "#FFD43B",
+      "fg": "#141216",
+      "h": "배달앱도<br>회사 점심에 걸었어요",
+      "kicker": "판이 바뀌는 중",
+      "layout": "number",
+      "ncap": "우버의 이지케이터 인수액 · 23억 달러",
+      "num": "3.0",
+      "src": "출처: NRN · PYMNTS(2026.10.06) · 환율 2026.12.14 기준",
+      "sub": "이지케이터는 최근 1년 거래액 25억 달러(약 3.3조 원)를 넘겼고, 10%대 후반으로 커지고 있어요.",
+      "unit": "조"
+    },
+    {
+      "bg": "#D9CCFF",
+      "fg": "#141216",
+      "h": "연말 회식 예산이<br>더 늘어요",
+      "kicker": "다음 관전 포인트",
+      "layout": "number",
+      "ncap": "올해 미국 회사 연말 파티 예산 전망",
+      "num": "+13",
+      "src": "출처: ezCater 리포트 · The Daily Upside(2026.11.19)",
+      "sub": "직원 84%가 올해 파티에 가겠다고 답했어요(작년 82%). 단체 주문이 몰리는 시즌이에요.",
+      "unit": "%"
+    },
+    {
+      "cta": "회사 간식으론 뭐가 제일 반가워요?",
+      "h": "피자 한 판보다<br><em>회사 한 곳</em>",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "도미노 4,000곳, 회사 단체주문 입점",
+        "1건에 25명분, 줄어든 객단가 메워요",
+        "우버도 3조 원 들여 같은 판에"
+      ],
+      "save": "저장해두고 내년 2,000곳 늘 때 비교해요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
