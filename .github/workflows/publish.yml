@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # 실행 요청 시점이 아니라 '지금' 최신 상태를 받아요(앞선 실행이 남긴 posted 표시를 보고 중복 게시를 막아요)
       - run: pip install requests
       - name: 발행
         env:
@@ -44,4 +46,5 @@ jobs:
           git config user.email "github-actions@users.noreply.github.com"
           git add -A
           git commit -m "올린 표시(posted.txt) 저장" || exit 0
-          git push
+          for i in 1 2 3; do git pull --rebase -q && git push && exit 0; sleep 5; done
+          exit 1
