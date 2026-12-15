@@ -6,8 +6,10 @@ on:
       folder:
         description: "올릴 폴더 이름 (예: posts/2026-10-01)"
         required: true
+  repository_dispatch:
+    types: [dtf_publish]   # Make가 매일 오전 9시(한국 시간) 정각에 보내는 게시 신호
   schedule:
-    - cron: "0 0 * * *"   # 매일 오전 9시(한국 시간). 실제 실행은 늦어질 수 있어요
+    - cron: "30 0 * * *"   # 예비: Make 신호가 안 왔을 때만 의미 있어요(이미 올렸으면 posted 표시를 보고 건너뜀). GitHub 사정으로 늦어질 수 있어요
 
 permissions:
   contents: write   # 올린 폴더에 posted.txt를 남기기 위해 필요해요
@@ -33,9 +35,10 @@ jobs:
             # 버튼으로 직접 실행: 문제가 있으면 빨간 X로 알려 줘요
             if [ ! -d "$FOLDER" ]; then echo "오류: $FOLDER 폴더가 없어요. 폴더 이름을 확인하세요"; exit 1; fi
           else
-            # 아침 예약 실행: 오늘 날짜 폴더가 없으면 조용히 쉬어요
+            # 아침 예약 실행(Make 신호·예비 cron): 오늘 날짜 폴더가 없으면 조용히 쉬어요
             FOLDER="posts/$(TZ=Asia/Seoul date +%F)"
             if [ ! -d "$FOLDER" ]; then echo "오늘($FOLDER)은 올릴 게 없어서 쉬어요"; exit 0; fi
+            if [ ! -f "$FOLDER/render_done.txt" ]; then echo "오늘($FOLDER)은 렌더링이 아직 안 끝나서 쉬어요"; exit 0; fi
           fi
           # 피드·릴스·스토리 중 아직 안 올린 것만 올려요(publish.py가 posted 표시를 보고 판단)
           python publish.py "$FOLDER"
