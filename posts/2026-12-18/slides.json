@@ -1,0 +1,106 @@
+{
+  "format": "v4",
+  "issue": "VOL.28 · 2026.12.18",
+  "reel_outro": "식당 고기, 마트에서도 살까요?",
+  "slides": [
+    {
+      "h": "고깃집 47곳을<br><em>1,345억</em>에 팔았어요",
+      "img_credit": "사진 제공: GEN Restaurant Group",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.ocbj.com/food/gen-restaurant-group-fires-up-retail-products/",
+      "img_url": "https://d27xrzeiyowx7g.cloudfront.net/wp-content/uploads/2026/04/GENK-ready-to-cook-e1775250873332.jpg",
+      "img_zoom": 1,
+      "kicker": "딜·투자 · VOL.28",
+      "layout": "cover",
+      "src": "환율 2026.12.17 기준(1달러=1,344.8원)",
+      "sub": "미국 K-BBQ 체인 '젠'이 식당을 접는 이유",
+      "swipe": "넘겨서 이유 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "1억 달러",
+          "미국 매장 47곳 매각가"
+        ],
+        [
+          "12개월",
+          "4단계로 나눠 넘겨요"
+        ],
+        [
+          "2,000곳+",
+          "포장육이 들어간 매장"
+        ]
+      ],
+      "h": "식당 대신<br>마트 냉장고로 가요",
+      "img_credit": "사진 제공: GEN Restaurant Group",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.ocbj.com/food/gen-restaurant-group-fires-up-retail-products/",
+      "img_url": "https://d27xrzeiyowx7g.cloudfront.net/wp-content/uploads/2026/04/GENK-ready-to-cook-e1775250873332.jpg",
+      "img_zoom": 1.4,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: GEN 보도자료(2026.12.10) · NRN(2026.12.11)"
+    },
+    {
+      "bg": "#FFD43B",
+      "fg": "#141216",
+      "h": "식당 매출이<br>계속 미끄러졌어요",
+      "kicker": "왜 ① 손님이 줄었어요",
+      "layout": "number",
+      "ncap": "3분기 기존 매장 매출 · 전년 대비",
+      "num": "-9.2",
+      "src": "출처: GEN 3분기 실적(2026.11.10) · Pulse 2.0(2026.08.11)",
+      "sub": "2분기 -9.3%에 이어 3분기도 -9.2%. 식당 매출은 12.7% 줄고 순손실은 550만 달러였어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#141216",
+      "fg": "#FFFFFF",
+      "h": "작년엔 없던 매출이<br>새로 생겼어요",
+      "kicker": "왜 ② 마트는 늘어요",
+      "layout": "number",
+      "ncap": "3분기 포장식품 매출 · 1년 전엔 0원",
+      "num": "63",
+      "src": "출처: GEN 3분기 실적(2026.11.10) · 환율 2026.12.17 기준",
+      "sub": "불고기 같은 조리용 고기를 코스트코 등 2,000곳 넘는 매장에서 팔아 470만 달러를 벌었어요.",
+      "unit": "억"
+    },
+    {
+      "bg": "#FF4D2E",
+      "fg": "#FFFFFF",
+      "h": "미국 장바구니에<br>K-푸드가 늘어요",
+      "kicker": "한국은?",
+      "layout": "number",
+      "ncap": "1~10월 K-푸드 대미 수출 · 16.8억 달러",
+      "num": "+11.7",
+      "src": "출처: 농림축산식품부 · 머니투데이방송(2026.11.19)",
+      "sub": "미국은 K-푸드 1위 시장이에요. 그중 라면 +29.1%, 과자 +14.8%로 크게 늘었어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#A8EFD2",
+      "fg": "#141216",
+      "h": "포장식품만으로<br>흑자를 노려요",
+      "kicker": "다음 관전 포인트",
+      "layout": "number",
+      "ncap": "2027년 말 목표 · 포장식품 연 매출 규모",
+      "num": "538",
+      "src": "출처: GEN 3분기 실적(2026.11.10) · 환율 2026.12.17 기준",
+      "sub": "목표는 연 4,000만 달러예요. 주주 승인과 남은 매장 이전이 다음 관전 포인트예요.",
+      "unit": "억"
+    },
+    {
+      "cta": "식당 맛 그대로 마트에서 사 봤어요?",
+      "h": "고기 굽던 식당이<br><em>마트 고기</em>를 팔아요",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "미국 매장 47곳, 1억 달러에 매각",
+        "식당 매출 -9.2%, 포장육은 새 매출",
+        "미국행 K-푸드 수출도 +11.7%"
+      ],
+      "save": "저장해두고 젠의 내년 성적표와 비교해 보세요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
