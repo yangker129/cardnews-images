@@ -1,0 +1,106 @@
+{
+  "format": "v4",
+  "issue": "VOL.31 · 2026.12.21",
+  "reel_outro": "치즈 라면, 먹어 볼 거예요?",
+  "slides": [
+    {
+      "h": "마카로니 치즈 회사가<br><em>라면</em>을 팔아요",
+      "img_credit": "사진 제공: Kraft Heinz Canada",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.businesswire.com/news/home/20260622058228/en/",
+      "img_url": "https://mms.businesswire.com/media/20260622058228/en/2835676/5/KD_Ramen_3_%283%29.jpg?download=1",
+      "img_zoom": 1,
+      "kicker": "신상 해부 · VOL.31",
+      "layout": "cover",
+      "src": "",
+      "sub": "캐나다에서 3주 만에 석 달 치가 팔렸어요",
+      "swipe": "넘겨서 이유 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "2026.07",
+          "캐나다 전국 출시"
+        ],
+        [
+          "3가지 맛",
+          "치즈·더 진한 치즈·매운맛"
+        ],
+        [
+          "3주 만에",
+          "석 달 치 예상량 판매"
+        ]
+      ],
+      "h": "국민 마카로니가<br>라면 코너로 갔어요",
+      "img_credit": "사진 제공: Kraft Heinz Canada",
+      "img_pos": "50% 45%",
+      "img_referer": "https://www.businesswire.com/news/home/20260622058228/en/",
+      "img_url": "https://mms.businesswire.com/media/20260622058228/en/2835676/5/KD_Ramen_3_%283%29.jpg?download=1",
+      "img_zoom": 1.4,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: Kraft Heinz Canada(2026.06.22) · CP·Noovo(2026.12.13)"
+    },
+    {
+      "bg": "#FF4D2E",
+      "fg": "#FFFFFF",
+      "h": "안방 북미 매출이<br>뒷걸음질 쳤어요",
+      "kicker": "왜 ① 본업이 주춤",
+      "layout": "number",
+      "ncap": "북미 3분기 유기적 매출 · 전년 대비",
+      "num": "-3.2",
+      "src": "출처: Kraft Heinz 실적(2026.11.04) · Food Business News(2026.11.05) · CP(2026.12.13)",
+      "sub": "간판 상품만으로는 장바구니를 붙잡기 어려워졌어요. 주가도 2017년 고점보다 70% 넘게 빠졌어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#FFD43B",
+      "fg": "#141216",
+      "h": "미국 라면 시장은<br>약 3.6조 원이에요",
+      "kicker": "왜 ② 라면은 커요",
+      "layout": "number",
+      "ncap": "미국 라면 시장 연 성장률 · 27억 달러",
+      "num": "+9",
+      "src": "출처: Food Dive · Mass Market Retailers(2026.10.06) · 환율 2026.12.17 기준",
+      "sub": "그중 치즈 라면은 3년 새 두 배로 컸어요. 치즈를 제일 잘 아는 회사가 들어갈 틈이 생긴 거예요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#141216",
+      "fg": "#FFFFFF",
+      "h": "미국 라면 코너,<br>K-라면도 쑥쑥 커요",
+      "kicker": "한국은?",
+      "layout": "number",
+      "ncap": "한국 라면 대미 수출 증가율 · 2026년 1~10월",
+      "num": "+29",
+      "src": "출처: aT·연합뉴스(2026.11.22) · CEO스코어데일리(2026.11.24) · 환율 2026.12.17 기준",
+      "sub": "1~10월 대미 수출은 2억 7,652만 달러(약 3,711억 원)예요. 크래프트가 뛰어들 바로 그 코너예요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#B9DCFF",
+      "fg": "#141216",
+      "h": "내년엔 미국 마트<br>라면 코너로 가요",
+      "kicker": "다음 관전 포인트",
+      "layout": "number",
+      "ncap": "미국판 치즈 라면 1개 가격 · 2027년 출시",
+      "num": "2.99",
+      "src": "출처: Food Dive(2026.10.06) · Food Business News(2026.11.05) · 환율 2026.12.17 기준",
+      "sub": "약 4,000원으로 프리미엄 라면보다 싸게 잡았어요. 크래프트 마카로니 치즈가 약 20년 만에 여는 새 카테고리예요.",
+      "unit": "달러"
+    },
+    {
+      "cta": "치즈 라면, 사 먹어 볼 거예요?",
+      "h": "익숙한 치즈 맛으로<br><em>낯선 코너</em>에 가요",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "북미 본업이 주춤하자 라면에 눈 돌렸어요",
+        "캐나다선 3주 만에 석 달 치 팔렸어요",
+        "내년 미국에선 K-라면과 한판 붙어요"
+      ],
+      "save": "저장해두고 내년 미국 출시 때 다시 봐요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
