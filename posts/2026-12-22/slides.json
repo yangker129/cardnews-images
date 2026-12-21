@@ -1,0 +1,106 @@
+{
+  "format": "v4",
+  "issue": "VOL.32 · 2026.12.22",
+  "reel_outro": "포장이 싸지면 더 사 갈 거예요?",
+  "slides": [
+    {
+      "h": "가스토 회사가 <em>식탁</em>을<br>없앤 가게를 내요",
+      "img_credit": "참고 사진 · Unsplash / Hikari Graf",
+      "img_pos": "50% 50%",
+      "img_referer": "https://unsplash.com/photos/a-wooden-box-filled-with-different-types-of-food-lE_WxCJo7cA",
+      "img_url": "https://images.unsplash.com/photo-1696677049263-cc38af1c7681?fm=jpg&q=80&w=2000&auto=format&fit=crop",
+      "img_zoom": 1.1,
+      "kicker": "브랜드 전략 · VOL.32",
+      "layout": "cover",
+      "src": "출처: 교도통신(2026.10.14) · 웹탄(2026.12.18)",
+      "sub": "일본 세금 하나가 외식 판을 흔들어요",
+      "swipe": "넘겨서 이유 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "3,214곳",
+          "가스토·바미얀 등 점포"
+        ],
+        [
+          "2027.04",
+          "식품 세금 8%→1%"
+        ],
+        [
+          "배달 전용",
+          "도쿄 도심 1호점 추진"
+        ]
+      ],
+      "h": "패밀리레스토랑 강자가<br>배달 전용점을 준비해요",
+      "img_credit": "참고 사진 · Unsplash / Hikari Graf",
+      "img_pos": "40% 55%",
+      "img_referer": "https://unsplash.com/photos/a-wooden-box-filled-with-different-types-of-food-lE_WxCJo7cA",
+      "img_url": "https://images.unsplash.com/photo-1696677049263-cc38af1c7681?fm=jpg&q=80&w=2000&auto=format&fit=crop",
+      "img_zoom": 1.5,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: 교도통신(2026.10.14) · Agencies(2026.12.13) · 스카이락 반기 실적"
+    },
+    {
+      "bg": "#FF4D2E",
+      "fg": "#FFFFFF",
+      "h": "같은 밥이 매장에선<br>90엔 더 비싸져요",
+      "kicker": "왜 ① 세금 차이",
+      "layout": "number",
+      "ncap": "포장 1% vs 매장 식사 10% · 2027.04~",
+      "num": "9",
+      "src": "출처: 넷숍담당자포럼(2026.12.18) · 겐다이(2026.09.14) · 환율 2026.12.11",
+      "sub": "1,000엔(약 8,200원) 식사가 포장 1,010엔, 매장 1,100엔이에요. 약 740원 차이예요.",
+      "unit": "%p"
+    },
+    {
+      "bg": "#FFD43B",
+      "fg": "#141216",
+      "h": "패밀리레스토랑에<br>앉는 손님이 줄어요",
+      "kicker": "왜 ② 앉는 손님 감소",
+      "layout": "number",
+      "ncap": "패밀리레스토랑 매장 식사 줄인다 · 1만 명 조사",
+      "num": "19.6",
+      "src": "출처: V포인트마케팅 조사(2026.10) · 넷숍담당자포럼(2026.12.18)",
+      "sub": "포장을 늘린다는 답(10.5%)보다 매장 식사를 줄인다는 답이 거의 두 배예요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#141216",
+      "fg": "#FFFFFF",
+      "h": "포장 손님 절반이<br>더 자주 사 갈래요",
+      "kicker": "판이 바뀌는 중",
+      "layout": "number",
+      "ncap": "세율 1%면 포장 더 쓴다 · 포장 이용자 442명",
+      "num": "53.4",
+      "src": "출처: 램프·QiQUMO 조사(2026.12.02~03) · 웹탄(2026.12.18)",
+      "sub": "39.4%는 평소보다 비싼 메뉴도 고르겠대요. 손님은 집으로 가도 지갑은 열려 있어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#B9DCFF",
+      "fg": "#141216",
+      "h": "세금은 2년 뒤<br>다시 8%로 돌아가요",
+      "kicker": "다음 관전 포인트",
+      "layout": "number",
+      "ncap": "식품 소비세 1% 적용 기간 · 2029년 3월까지",
+      "num": "2",
+      "src": "출처: Time Out Tokyo(2026.12.16) · 넷숍담당자포럼(2026.12.18)",
+      "sub": "21.3%는 감세 기간에 식습관을 바꾸겠대요. 배달 전용 가게가 그 뒤에도 남을지가 관건이에요.",
+      "unit": "년"
+    },
+    {
+      "cta": "식탁 없는 가스토, 시켜 먹을 거예요?",
+      "h": "세금이 바뀌자<br><em>식탁</em>부터 뺐어요",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "포장·매장 세금 차이가 9%p로 커져요",
+        "앉는 손님은 줄고 포장 손님은 늘어요",
+        "스카이락은 배달 전용점으로 먼저 움직여요"
+      ],
+      "save": "저장해두고 내년 4월 일본 외식 판을 봐요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
