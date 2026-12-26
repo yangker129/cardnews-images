@@ -351,6 +351,10 @@ KINDS = {"cover": cover, "product": product, "insight": insight}
 def main(spec_path):
     spec_path = Path(spec_path)
     spec = json.loads(spec_path.read_text())
+    if spec.get("format") == "v5":
+        sys.path.insert(0, str(Path(__file__).parent))
+        import render_v5
+        return render_v5.main(spec_path)
     if spec.get("format") == "v4":
         sys.path.insert(0, str(Path(__file__).parent))
         import render_v4

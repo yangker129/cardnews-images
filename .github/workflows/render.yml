@@ -39,6 +39,9 @@ jobs:
           # 폰트: 저장소에 넣어 둔 Noto Sans CJK를 시스템 폰트 자리에 복사 (apt 미사용)
           sudo mkdir -p /usr/share/fonts/opentype/noto
           sudo cp assets/fonts/*.ttc /usr/share/fonts/opentype/noto/
+          # v5 제목·숫자 폰트(검은고딕 Black Han Sans, Anton · 둘 다 OFL)
+          sudo mkdir -p /usr/share/fonts/truetype/dtf
+          sudo cp assets/fonts/*.ttf /usr/share/fonts/truetype/dtf/
           fc-cache -f > /dev/null
           fc-list | grep -c "Noto Sans CJK" 
           # ffmpeg: PyPI의 정적 빌드 사용 (apt 미사용)
