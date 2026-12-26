@@ -83,6 +83,142 @@ def frame(card, bg, idx, total, issue, top_text, bottom_text):
     return im
 
 
+
+# ───────────── v5(컬러 블록 포스터형) 릴스·스토리: 검은 바탕 + 장별 포인트색 + 검은고딕/Anton ─────────────
+DARK = (20, 18, 22)
+ASSETS = Path(__file__).resolve().parent.parent / "assets" / "fonts"
+PALETTE = ["#E8321E", "#FFE14D", "#1F3FD1", "#13704B", "#FF9BD2", "#9C8CF5"]
+_glyph_cache = {}
+
+
+def vfont(name, size):
+    f = {"bhs": ASSETS / "BlackHanSans-Regular.ttf", "anton": ASSETS / "Anton-Regular.ttf"}[name]
+    return ImageFont.truetype(str(f), size) if f.exists() else font(size)
+
+
+def has_glyph(fnt, ch):
+    key = (getattr(fnt, "path", ""), ch)
+    if key not in _glyph_cache:
+        try:
+            from fontTools.ttLib import TTFont
+            tt = _glyph_cache.setdefault(("tt", key[0]), TTFont(key[0]) if key[0] else None)
+            _glyph_cache[key] = bool(tt) and ord(ch) in tt.getBestCmap()
+        except Exception:
+            _glyph_cache[key] = True
+    return _glyph_cache[key]
+
+
+def vtext(d, xy, text, fnt, fill, measure=False):
+    """글자가 폰트에 없으면(①, → 등) Noto로 대신 그려요. measure=True면 폭만 돌려줘요."""
+    x, y = xy
+    fb = font(int(fnt.size * 0.9))
+    asc = fnt.getmetrics()[0]
+    for ch in text:
+        f = fnt if has_glyph(fnt, ch) else fb
+        dy = asc - f.getmetrics()[0] if f is not fnt else 0
+        if not measure:
+            d.text((x, y + dy), ch, font=f, fill=fill)
+        x += d.textlength(ch, font=f)
+    return x - xy[0]
+
+
+def grain_bg(color):
+    import random
+    im = Image.new("RGB", (W, H), color)
+    n = Image.effect_noise((W // 2, H // 2), 40).resize((W, H))
+    im = Image.blend(im, Image.merge("RGB", (n, n, n)), 0.06)
+    return im
+
+
+def bands(d, y, h):
+    seg = W / len(PALETTE)
+    for i, c in enumerate(PALETTE):
+        d.rectangle([int(i * seg), y, int((i + 1) * seg), y + h], fill=hex2rgb(c))
+
+
+def poster_card(card, scale, accent):
+    cw, ch = int(card.width * scale), int(card.height * scale)
+    c = card.resize((cw, ch), Image.LANCZOS)
+    off = 18
+    layer = Image.new("RGBA", (cw + off, ch + off), (0, 0, 0, 0))
+    ImageDraw.Draw(layer).rectangle([off, off, cw + off - 1, ch + off - 1], fill=accent + (255,))
+    layer.paste(c, (0, 0))
+    ImageDraw.Draw(layer).rectangle([0, 0, cw - 1, ch - 1], outline=(255, 255, 255), width=4)
+    return layer
+
+
+def dots(d, cx, y, total, idx, accent):
+    r, gap, long = 9, 14, 48
+    widths = [long if i == idx else r * 2 for i in range(total)]
+    x = cx - (sum(widths) + gap * (total - 1)) / 2
+    for i, w in enumerate(widths):
+        box = [x, y, x + w, y + r * 2]
+        if i == idx:
+            d.rounded_rectangle(box, radius=r, fill=accent)
+        else:
+            d.rounded_rectangle(box, radius=r, outline=accent, width=4)
+        x += w + gap
+
+
+def clean_kicker(t):
+    for a, b in (("①", "1."), ("②", "2."), ("③", "3."), ("④", "4.")):
+        t = t.replace(a, b)
+    return t
+
+
+def frame_v5(card, accent, idx, total, issue, top_text, bottom_text):
+    im = grain_bg(DARK)
+    d = ImageDraw.Draw(im)
+    bands(d, 0, 16)
+    fa = vfont("anton", 46)
+    d.text((60, 92), "DROP THE FOOD", font=fa, fill=(255, 255, 255))
+    tw = d.textlength(issue, font=fa)
+    d.text((W - 60 - tw, 92), issue, font=fa, fill=accent)
+    fb = vfont("bhs", 68)
+    while vtext(d, (0, 0), top_text, fb, accent, measure=True) > W - 120 and fb.size > 40:
+        fb = vfont("bhs", fb.size - 4)
+    vtext(d, (60, 190), top_text, fb, accent)
+    layer = poster_card(card, 0.80, accent)
+    x, y = (W - layer.width) // 2 + 6, 310
+    im.paste(layer, (x, y), layer)
+    by = y + layer.height + 44
+    dots(d, W / 2, by, total, idx, accent)
+    bf = vfont("bhs", 50)
+    btw = vtext(d, (0, 0), bottom_text, bf, (255, 255, 255), measure=True)
+    vtext(d, ((W - btw) / 2, by + 52), bottom_text, bf, (255, 255, 255))
+    bands(d, H - 16, 16)
+    return im
+
+
+def story_v5(cover, accent, issue):
+    st = grain_bg(DARK)
+    d = ImageDraw.Draw(st)
+    bands(d, 0, 20)
+    # 기울어진 NEW POST 스티커
+    fs = vfont("anton", 64)
+    tw = int(d.textlength("NEW POST", font=fs))
+    stk = Image.new("RGBA", (tw + 80, 110), (0, 0, 0, 0))
+    ImageDraw.Draw(stk).rounded_rectangle([0, 0, tw + 79, 109], radius=55, fill=accent + (255,))
+    ImageDraw.Draw(stk).text((40, 12), "NEW POST", font=fs, fill=DARK)
+    stk = stk.rotate(4, expand=True, resample=Image.BICUBIC)
+    st.paste(stk, (52, 110), stk)
+    fa = vfont("anton", 46)
+    d.text((W - 60 - d.textlength(issue, font=fa), 138), issue, font=fa, fill=(255, 255, 255))
+    fh = vfont("bhs", 96)
+    vtext(d, (60, 262), "새 카드뉴스가", fh, (255, 255, 255))
+    vtext(d, (60, 372), "올라왔어요", fh, accent)
+    layer = poster_card(cover, 0.70, accent)
+    lx, ly = (W - layer.width) // 2 + 6, 520
+    st.paste(layer, (lx, ly), layer)
+    fp = vfont("bhs", 50)
+    label = "프로필에서 7장 전체 보기 →"
+    pw = vtext(d, (0, 0), label, fp, DARK, measure=True)
+    py = ly + layer.height + 56
+    d.rounded_rectangle([(W - pw) / 2 - 44, py, (W + pw) / 2 + 44, py + 100], radius=50, fill=accent)
+    vtext(d, ((W - pw) / 2, py + 22), label, fp, DARK)
+    bands(d, H - 20, 20)
+    return st
+
 def strip_tags(s):
     import re
     return re.sub(r"<[^>]+>", " ", s).replace("  ", " ").strip()
@@ -95,6 +231,10 @@ def build(folder):
     issue = spec["issue"].split("·")[0].strip()
     total = len(slides)
     tmp = Path(tempfile.mkdtemp())
+    v5 = spec.get("format") == "v5"
+    if v5:
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from render_v5 import slide_colors as v5colors
     frames, durs = [], []
     for i, s in enumerate(slides, 1):
         card = Image.open(folder / f"slide_{i:02d}.png").convert("RGB")
@@ -113,7 +253,12 @@ def build(folder):
         else:
             top, bottom, dur = "그래서, 결론은요", spec.get("reel_outro", "여러분 생각은요? 댓글로!"), 3.6
         p = tmp / f"f{i:02d}.png"
-        frame(card, bg, i - 1, total, issue, top, bottom).save(p)
+        if v5:
+            acc = hex2rgb(v5colors(s, spec.get("issue", ""))[2])
+            top = clean_kicker(top)
+            frame_v5(card, acc, i - 1, total, issue, top, bottom).save(p)
+        else:
+            frame(card, bg, i - 1, total, issue, top, bottom).save(p)
         frames.append(p); durs.append(dur)
 
     # ffmpeg: 각 장면 살짝 줌인 → xfade 슬라이드 전환
@@ -153,19 +298,22 @@ def build(folder):
 
     # 스토리: 표지 카드 + 새 게시물 안내
     cover = Image.open(folder / "slide_01.png").convert("RGB")
-    st = Image.new("RGB", (W, H), (255, 212, 59))
-    d = ImageDraw.Draw(st)
-    for yy in range(40, H, 64):
-        for xx in range(40 + (yy // 64 % 2) * 32, W, 64):
-            d.ellipse([xx - 5, yy - 5, xx + 5, yy + 5], fill=(237, 194, 41))
-    pill(d, (60, 150), "NEW POST", font(64), (255, 77, 46), (255, 255, 255), pad=(40, 16), outline=INK)
-    d.text((60, 300), "새 카드뉴스가 올라왔어요", font=font(64), fill=INK)
-    layer = card_with_shadow(cover, 0.82)
-    lx, ly = (W - layer.width) // 2, 440
-    st = st.convert("RGBA"); st.alpha_composite(layer, (lx, ly)); st = st.convert("RGB")
-    d = ImageDraw.Draw(st)
-    pill(d, (60, ly + layer.height + 60), "프로필에서 7장 전체 보기 →", font(48, True), INK, (255, 255, 255), pad=(36, 18))
-    st.save(folder / "story.jpg", quality=92)
+    if v5:
+        story_v5(cover, hex2rgb(v5colors(slides[0], spec.get("issue", ""))[2]), issue).save(folder / "story.jpg", quality=92)
+    st = None if v5 else Image.new("RGB", (W, H), (255, 212, 59))
+    if not v5:
+        d = ImageDraw.Draw(st)
+        for yy in range(40, H, 64):
+            for xx in range(40 + (yy // 64 % 2) * 32, W, 64):
+                d.ellipse([xx - 5, yy - 5, xx + 5, yy + 5], fill=(237, 194, 41))
+        pill(d, (60, 150), "NEW POST", font(64), (255, 77, 46), (255, 255, 255), pad=(40, 16), outline=INK)
+        d.text((60, 300), "새 카드뉴스가 올라왔어요", font=font(64), fill=INK)
+        layer = card_with_shadow(cover, 0.82)
+        lx, ly = (W - layer.width) // 2, 440
+        st = st.convert("RGBA"); st.alpha_composite(layer, (lx, ly)); st = st.convert("RGB")
+        d = ImageDraw.Draw(st)
+        pill(d, (60, ly + layer.height + 60), "프로필에서 7장 전체 보기 →", font(48, True), INK, (255, 255, 255), pad=(36, 18))
+        st.save(folder / "story.jpg", quality=92)
 
     # 스토리 영상: 같은 이미지에 살짝 줌인 + 배경음 (배경음이 없으면 영상은 만들지 않고 이미지 스토리로 올려요)
     if bgm.exists():

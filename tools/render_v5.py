@@ -258,6 +258,33 @@ def slide_html(s, i, n, issue):
             f'<body class="{" ".join(cls)}" style="{style}">{top}{body}</body></html>')
 
 
+def slide_colors(s, issue):
+    """릴스·스토리에서 쓰는 장별 색: (배경, 글자, 포인트색). 포인트색은 검은 바탕에서 잘 보이는 쪽."""
+    vol = vol_no(issue)
+    k = s.get("layout", "photo")
+    if k in ("cover", "photo"):
+        bg, ink = COVER_SET[vol % len(COVER_SET)] if not s.get("v5_bg") else (s["v5_bg"], s.get("v5_fg", "#141216"))
+        cands = [bg, ink]
+    elif k == "facts":
+        bg, ink, stk = FACTS_SET[vol % len(FACTS_SET)]
+        cands = [bg, stk]
+    elif k == "number":
+        bg, ink = pair_for(s, RED)
+        cands = [bg, ink]
+    else:
+        bg, ink = "#FFE14D", "#E8321E"
+        cands = [ink, bg]
+
+    def lum(h):
+        r, g, b = (int(h.lstrip("#")[i:i + 2], 16) / 255 for i in (0, 2, 4))
+        f = lambda c: c / 12.92 if c <= .03928 else ((c + .055) / 1.055) ** 2.4
+        return .2126 * f(r) + .7152 * f(g) + .0722 * f(b)
+    accent = max(cands, key=lambda h: (lum(h) + .05) / .0574)
+    if k == "summary":
+        accent = "#FF9BD2"
+    return bg, ink, accent
+
+
 def main(spec_path):
     import render  # 사진 받기(fetch_images)는 v3·v4와 같은 방식을 써요
     spec_path = Path(spec_path)

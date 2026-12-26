@@ -45,7 +45,7 @@ jobs:
           fc-cache -f > /dev/null
           fc-list | grep -c "Noto Sans CJK" 
           # ffmpeg: PyPI의 정적 빌드 사용 (apt 미사용)
-          pip install -q playwright pillow imageio-ffmpeg
+          pip install -q playwright pillow imageio-ffmpeg fonttools
           if ! command -v ffmpeg > /dev/null; then
             sudo ln -sf "$(python -c 'import imageio_ffmpeg; print(imageio_ffmpeg.get_ffmpeg_exe())')" /usr/local/bin/ffmpeg
           fi
