@@ -1,0 +1,102 @@
+{
+  "format": "v5",
+  "issue": "VOL.39 · 2026.12.29",
+  "reel_outro": "3달러면 뭘 먹고 싶어요?",
+  "slides": [
+    {
+      "h": "3달러 지킨 타코벨<br>새 메뉴는 <em>치킨</em>뿐",
+      "img_credit": "사진 제공: Taco Bell",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.prnewswire.com/news-releases/taco-bell-takes-3-luxe-value-to-a-new-level-with-new-menu-items-concert-experiences-and-more-302972280.html",
+      "img_url": "https://mmx.prnewswire.com/media/MS2056840/E127_Digital_NAT_LuxeValueMenu_Trio_PR_Standard_1450x850.jpg?p=original",
+      "img_zoom": 1,
+      "kicker": "브랜드 전략 · VOL.39",
+      "layout": "cover",
+      "src": "타코벨 보도자료(2026.12.21) · 환율 2026.12.24 기준(1달러=1,335.4원)",
+      "sub": "1년 새 값 오른 메뉴엔 공통점이 있어요",
+      "swipe": "넘겨서 이유 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "10개",
+          "전부 3달러 이하 그대로"
+        ],
+        [
+          "4개",
+          "1년 전보다 값 올림"
+        ],
+        [
+          "3개",
+          "새로 넣은 치킨 메뉴"
+        ]
+      ],
+      "h": "새해 3달러 메뉴판<br>이렇게 바뀌어요",
+      "img_credit": "사진 제공: Taco Bell",
+      "img_pos": "45% 55%",
+      "img_referer": "https://www.prnewswire.com/news-releases/taco-bell-takes-3-luxe-value-to-a-new-level-with-new-menu-items-concert-experiences-and-more-302972280.html",
+      "img_url": "https://mmx.prnewswire.com/media/MS2056840/E127_Digital_NAT_LuxeValueMenu_Trio_PR_Standard_1450x850.jpg?p=original",
+      "img_zoom": 1.3,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: 타코벨 보도자료(2026.12.21) · QSR Pro(2026.12.23)"
+    },
+    {
+      "bg": "#FF4D2E",
+      "h": "2020년 이후 첫<br>분기 마이너스예요",
+      "kicker": "왜 ① 손님 되찾기",
+      "layout": "number",
+      "ncap": "타코벨 2026년 3분기 동일매장 매출",
+      "num": "-4",
+      "src": "출처: NRN(2026.11.03) · OC비즈니스저널(2026.11.03)",
+      "sub": "7월 식품 안전 이슈 여파였어요. 회사는 9월 말부터 업계보다 빠르게 회복 중이라고 했어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#B9DCFF",
+      "h": "가장 많이 오른 건<br>소고기 메뉴예요",
+      "kicker": "왜 ② 소고기값",
+      "layout": "number",
+      "ncap": "비피 포테이토 그릴러 1년 새 가격 인상률",
+      "num": "+12",
+      "src": "출처: QSR Pro(2026.12.23) · 포춘(2026.12.04)",
+      "sub": "2.49→2.79달러(약 3,730원)가 됐어요. 미국 다진 소고기값은 올해 1파운드 7달러를 넘었어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#141216",
+      "h": "밖에서 먹는 값이<br>계속 오르고 있어요",
+      "kicker": "판이 바뀌는 중",
+      "layout": "number",
+      "ncap": "미국 외식 물가 1년 상승률(2026년 11월)",
+      "num": "3.9",
+      "src": "출처: 미국 노동통계국 CPI(2026.12.10) · Vinetur(2026.12.11)",
+      "sub": "패스트푸드는 3.6%, 일반 식당은 4.2% 올랐어요. '3달러 이하' 같은 선이 손님에게 더 크게 보여요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#A8EFD2",
+      "h": "다음 3달러는<br>메뉴 밖에서 팔아요",
+      "kicker": "다음 관전 포인트",
+      "layout": "number",
+      "ncap": "1월 5~7일 LA 공연 '럭스 페스트' 티켓값",
+      "num": "3",
+      "src": "출처: 타코벨 보도자료(2026.12.21) · NRN(2026.12.21)",
+      "sub": "티켓은 1인 2장, 세금 별도예요. 회사는 2027년에 메뉴 밖 '럭스 경험'을 더 내놓는대요.",
+      "unit": "달러"
+    },
+    {
+      "cta": "3달러면 뭘 사 먹고 싶어요?",
+      "h": "3달러 선은 지키고<br><em>속</em>을 바꿔요",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "10개 메뉴 모두 3달러 이하 유지",
+        "값 올리고 치킨 신메뉴로 교체",
+        "다음 가치는 3달러 공연 경험"
+      ],
+      "save": "저장해두고 외식 가격 볼 때 꺼내봐요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
