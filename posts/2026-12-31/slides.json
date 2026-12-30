@@ -1,0 +1,102 @@
+{
+  "format": "v5",
+  "issue": "VOL.41 · 2026.12.31",
+  "reel_outro": "어느 커피 자주 마셔요?",
+  "slides": [
+    {
+      "h": "세계 1위 커피 체인<br>자리가 <em>흔들려요</em>",
+      "img_credit": "사진 제공: Luckin Coffee",
+      "img_pos": "50% 50%",
+      "img_referer": "https://www.bevnet.com/pr/2026/12/21/luckin-coffee-opens-new-fifth-avenue-location-in-midtown-manhattan",
+      "img_url": "https://dg6qn11ynnp6a.cloudfront.net/press-releases/149631838.luckin.coffee.new.store.12.21.jpg",
+      "img_zoom": 1,
+      "kicker": "숫자로 보는 F&B · VOL.41",
+      "layout": "cover",
+      "src": "출처: 각 사 실적 발표(2026년 9월 말 기준)",
+      "sub": "스타벅스까지 남은 매장, 2,698곳",
+      "swipe": "넘겨서 이유 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "3만 8,909곳",
+          "루이싱 매장(9월 말)"
+        ],
+        [
+          "4만 1,607곳",
+          "스타벅스 매장(9월 말)"
+        ],
+        [
+          "12.21",
+          "뉴욕 5번가점 개점"
+        ]
+      ],
+      "h": "중국 루이싱이<br>뉴욕 5번가에 열었어요",
+      "img_credit": "사진 제공: Luckin Coffee",
+      "img_pos": "40% 50%",
+      "img_referer": "https://www.bevnet.com/pr/2026/12/21/luckin-coffee-opens-new-fifth-avenue-location-in-midtown-manhattan",
+      "img_url": "https://dg6qn11ynnp6a.cloudfront.net/press-releases/149631838.luckin.coffee.new.store.12.21.jpg",
+      "img_zoom": 1.3,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: 루이싱(2026.11.03·12.21) · 스타벅스(2026.10.29) 발표"
+    },
+    {
+      "bg": "#FF4D2E",
+      "h": "석 달 동안<br>하루 28곳씩 늘었어요",
+      "kicker": "왜 ① 무서운 출점 속도",
+      "layout": "number",
+      "ncap": "루이싱 순증 매장 · 2026년 7~9월",
+      "num": "2,599",
+      "src": "출처: 루이싱 실적(2026.11.03) · 스타벅스 실적(2026.10.29)",
+      "sub": "스타벅스는 1년(2025.10~2026.9) 동안 617곳 늘었어요. 출점 속도부터 다른 판이에요.",
+      "unit": "곳"
+    },
+    {
+      "bg": "#141216",
+      "h": "매장 하나당 매출은<br>오히려 줄었어요",
+      "kicker": "왜 ② 매장당은 주춤",
+      "layout": "number",
+      "ncap": "루이싱 직영점 같은 매장 매출 · 7~9월",
+      "num": "-11.1",
+      "src": "출처: 루이싱 실적 발표(2026.11.03) · KuCoin 뉴스(2026.11.03)",
+      "sub": "작년 배달앱 할인 경쟁으로 기준이 높았던 탓이래요. 그래도 전체 매출은 17% 늘었어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#A8EFD2",
+      "h": "한국에선 저가 커피가<br>500곳 더 늘렸어요",
+      "kicker": "한국은?",
+      "layout": "number",
+      "ncap": "메가MGC커피 · 2026년 10월 1일 돌파",
+      "num": "4,500",
+      "src": "출처: 아이뉴스24 · SBS Biz(2026.10.02)",
+      "sub": "2025년 11월 4,000호점을 넘긴 뒤 약 10개월 만이에요. 가깝고 싼 커피가 매장 수를 키워요.",
+      "unit": "호점"
+    },
+    {
+      "bg": "#FFD43B",
+      "h": "석 달 새 늘린 매장과<br>비슷한 차이예요",
+      "kicker": "다음 관전 포인트",
+      "layout": "number",
+      "ncap": "스타벅스와 루이싱 매장 수 차이 · 9월 말",
+      "num": "2,698",
+      "src": "출처: 각 사 실적 발표 · Chain Store Age(2026.09.09)",
+      "sub": "다음 실적 발표에서 순위를 확인할 수 있어요. 미국은 뉴욕 22곳(9월)으로 아직 작아요.",
+      "unit": "곳"
+    },
+    {
+      "cta": "동네에 커피 매장 몇 곳 있어요?",
+      "h": "커피 1위 싸움<br><em>매장 수</em>로 붙었어요",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "루이싱 3만 8,909곳, 차이 2,698곳",
+        "석 달 새 2,599곳 늘린 출점 속도",
+        "같은 매장 매출 -11.1%는 숙제"
+      ],
+      "save": "저장해두고 다음 실적 때 비교해봐요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
