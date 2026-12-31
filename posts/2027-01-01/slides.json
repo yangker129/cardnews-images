@@ -1,0 +1,102 @@
+{
+  "format": "v5",
+  "issue": "VOL.42 · 2027.01.01",
+  "reel_outro": "버거는 어디 거 좋아해요?",
+  "slides": [
+    {
+      "h": "쫓아내려던 가맹점<br>매장 <em>163곳</em> 샀어요",
+      "img_credit": "사진 제공: Wendy's",
+      "img_pos": "50% 50%",
+      "img_referer": "https://finviz.com/news/434761/wendys-doubles-down-on-fresh-beef-and-exceptional-value-with-new-999-daves-double-combo",
+      "img_url": "https://mmx.prnewswire.com/media/MS2055576/9-99-Daves-Single.jpg?id=OA3135861",
+      "img_zoom": 1,
+      "kicker": "딜·투자 · VOL.42",
+      "layout": "cover",
+      "src": "환율 2026.12.28 기준(1달러=1,335.8원)",
+      "sub": "웬디스가 직접 굽기로 한 이유",
+      "swipe": "넘겨서 이유 보기 →"
+    },
+    {
+      "facts": [
+        [
+          "709억 원",
+          "163곳 경매 낙찰가"
+        ],
+        [
+          "매장당 4.4억",
+          "평균 약 32.6만 달러"
+        ],
+        [
+          "1월",
+          "인수 마무리 예정"
+        ]
+      ],
+      "h": "파산한 가맹점 매장을<br>본사가 사들여요",
+      "img_credit": "사진 제공: Wendy's",
+      "img_pos": "55% 45%",
+      "img_referer": "https://finviz.com/news/434761/wendys-doubles-down-on-fresh-beef-and-exceptional-value-with-new-999-daves-double-combo",
+      "img_url": "https://mmx.prnewswire.com/media/MS2055576/9-99-Daves-Single.jpg?id=OA3135861",
+      "img_zoom": 1.3,
+      "kicker": "무슨 일",
+      "layout": "facts",
+      "src": "출처: 웬디스 보도자료(2026.12.22) · Verdict(2026.12.23)"
+    },
+    {
+      "bg": "#FF4D2E",
+      "h": "값은 올랐는데<br>손님은 줄었어요",
+      "kicker": "왜 ① 손님이 줄었어요",
+      "layout": "number",
+      "ncap": "웬디스 미국 매장 방문객 · 2026년 3분기",
+      "num": "-11.9",
+      "src": "출처: QSR Magazine(2026.12.21) · 웬디스 실적(2026.11.05)",
+      "sub": "같은 매장 매출은 5.7% 줄었어요. 한 번에 내는 돈은 6.2% 늘었지만 오는 사람이 줄었어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#FFD43B",
+      "h": "가맹점은 적자로<br>돌아섰어요",
+      "kicker": "왜 ② 가맹점이 지쳤어요",
+      "layout": "number",
+      "ncap": "메리티지 같은 매장 매출 · 2026년 상반기",
+      "num": "-8.3",
+      "src": "출처: QSR Magazine(2026.12.21) · 환율 2026.12.28 기준",
+      "sub": "2025년 -7.2%에 이어 또 줄었어요. 웬디스는 못 받은 로열티 등 약 1,962억 원을 문제 삼았어요.",
+      "unit": "%"
+    },
+    {
+      "bg": "#141216",
+      "h": "본사가 직접 굽는<br>가게가 늘어나요",
+      "kicker": "판이 바뀌는 중",
+      "layout": "number",
+      "ncap": "인수 뒤 웬디스 미국 직영점 비중",
+      "num": "10",
+      "src": "출처: Restaurant Dive(2026.12.22)",
+      "sub": "3분기 직영점은 422곳(약 8%)이었어요. 163곳을 더하면 10%를 넘어요.",
+      "unit": "%+"
+    },
+    {
+      "bg": "#A8EFD2",
+      "h": "줄이면서 동시에<br>직접 살려요",
+      "kicker": "다음 관전 포인트",
+      "layout": "number",
+      "ncap": "웬디스 미국 매장 1년 새 순감소 · 3분기 말",
+      "num": "-268",
+      "src": "출처: QSR Magazine(2026.12.21)",
+      "sub": "미국 매장은 5,711곳이에요. 약한 매장은 닫고, 남길 매장은 본사가 직접 맡아 살려 보는 실험이에요.",
+      "unit": "곳"
+    },
+    {
+      "cta": "버거는 어디 거 자주 먹어요?",
+      "h": "망한 가맹점을<br>본사가 <em>직접</em> 맡아요",
+      "kicker": "정리",
+      "layout": "summary",
+      "points": [
+        "163곳을 709억 원에 낙찰",
+        "손님 줄고 가맹점은 적자",
+        "직영 비중 10% 넘게 키워요"
+      ],
+      "save": "저장해두고 프랜차이즈 흐름 볼 때 봐요",
+      "src": "공개 정보를 바탕으로 정리했어요 · 광고·협찬 아님"
+    }
+  ]
+}
